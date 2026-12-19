@@ -1,0 +1,28 @@
+{
+  "_not": "Mesaj boşluklarını dolduran listeler. Hepsi uydurmadır. {isim}, {arkadas}, {marka}, {urun}, {sehir}, {oyun}, {ders}, {gun} buradan gelir. {tutar} turler.json'daki aralıktan, {saat}/{kod}/{link}/{yuzde}/{sure} koddan üretilir.",
+  "isimler": ["Mehmet","Elif","Ahmet","Zeynep","Mustafa","Ayşe","Emre","Selin","Burak","Defne","Can","Merve","Kerem","Ece","Oğuz","Derya","Yusuf","Buse","Tolga","Gizem","Arda","Nehir","Deniz","Berk","İrem","Kaan","Sude","Barış","Pınar","Cem","Aslı","Onur","Yağmur","Hakan","Melis","Serkan","Nazlı","Volkan","Dilara","Taner","Ceren","Murat","Büşra","Efe","Sevgi","Alper","Naz","Furkan","Hande","Koray"],
+  "markalar": {
+    "yatirim": ["KazançPlus","AltınOran","BorsaCepte","FinansAda","YatırımKöşkü","ParaBüyüt"],
+    "kargo": ["HızlıKargo","YolcuKargo","SeriKargo","OkKargo","TekKargo"],
+    "kargo_gercek": ["HızlıKargo"],
+    "banka": ["YeşilBank","YeşilBank Destek","MaviKasa","BankaNet Güvenlik","AnadoluPara"],
+    "banka_gercek": ["YeşilBank"],
+    "alisveris": ["Sepetim","PazarCepte","İlanKöşesi","Alışveristan","UcuzaSat","ModaSepeti"],
+    "alisveris_gercek": ["Sepetim"],
+    "oyun": ["ElmasAvcı","KaleSavaşı","PikselOrman","SüperKoşu","UzayDiyarı","EjderVadisi"],
+    "oyun_gercek": ["ElmasAvcı"],
+    "sosyal": ["Akış","FotoAkış","GençGündem","Kıvılcım"],
+    "sosyal_gercek": ["Akış"],
+    "is": ["GençKariyer","BursKöprüsü","EvdenKazan","İşBulurum","Kariyerim Plus"],
+    "cekilis": ["MegaŞans","TalihAdası","HediyeKöprüsü","ŞansBahçesi","ÇekilişDünyası"],
+    "okul": ["Okulum"],
+    "genel": ["ParaPostası","GüvenHat","DestekMerkezi","ResmiHat"]
+  },
+  "urunler": ["telefon","kulaklık","oyun konsolu","tablet","spor ayakkabı","bisiklet","laptop","akıllı saat","gitar","ders kitabı seti","oyun kolu","powerbank","kamera","mont","çanta","hoparlör","klavye","monitör","elektrikli scooter","kitaplık","masa lambası","fotoğraf makinesi","satranç takımı","kış montu","sırt çantası"],
+  "sehirler": ["Ankara","İzmir","Bursa","Konya","Adana","Trabzon","Eskişehir","Gaziantep","Samsun","Antalya","Kayseri","Mersin","Denizli","Malatya","Erzurum","Balıkesir","Manisa","Sivas","Tekirdağ","Edirne","Van","Kocaeli"],
+  "oyunlar": ["ElmasAvcı","KaleSavaşı","PikselOrman","SüperKoşu","UzayDiyarı","EjderVadisi"],
+  "dersler": ["matematik","fizik","edebiyat","kimya","biyoloji","tarih","İngilizce","coğrafya"],
+  "gunler": ["bugün","yarın"],
+  "sureler": ["10 dakika","15 dakika","30 dakika","1 saat","2 saat"],
+  "linkKelimeleri": ["takip","dogrula","odeme","giris","kazan","hediye","guvenli","onay","bilgi","firsat"]
+}

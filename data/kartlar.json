@@ -1,0 +1,47 @@
+[
+ {
+  "id": "kapi_saticisi",
+  "baslik": "Günün Olayı: Kapıdaki Satıcı",
+  "sahne": "Kapı çaldı. Takım elbiseli biri, elinde bir paket tutuyor: \"Devlet destekli yangın güvenlik cihazı! Bugün son gün, sadece {tutar} TL. Hemen karar vermelisiniz.\" Kimlik kartı göstermiyor, hangi kurumdan geldiğini söylemiyor.",
+  "secenekler": [
+   {
+    "metin": "Hemen al, fırsat kaçmasın",
+    "sonuc": "tuzak",
+    "geriBildirim": "Tuzak buydu. Kimlik ve kurum doğrulaması yoktu, \"bugün son gün\" baskısı vardı. Devlet destekli ürünler kapıdan satılmaz.",
+    "isaretler": [
+     "acele",
+     "kimlik_taklidi"
+    ]
+   },
+   {
+    "metin": "Kibarca reddet ve ailene danış",
+    "sonuc": "guvenli",
+    "geriBildirim": "Doğru yol: acele karar vermemek, kimlik sormak ve ailene danışmak. Gerçek bir kurum beklemeyi kabul eder.",
+    "isaretler": []
+   }
+  ],
+  "yorum": "İşaretler: \"bugün son gün\" acelesi; kimlik ve kurum doğrulaması yok."
+ },
+ {
+  "id": "atm_yardim",
+  "baslik": "Günün Olayı: ATM’de \"Yardım\" Eden Kişi",
+  "sahne": "ATM’de para çekerken yanındaki kişi: \"Zorlanıyorsun gibi, yardım edeyim. Şifreni söyle, ben yapayım.\" Arkanda sıra var.",
+  "secenekler": [
+   {
+    "metin": "Şifreni söyle, yardım etsin",
+    "sonuc": "tuzak",
+    "geriBildirim": "Tuzak buydu. Kart şifresi hiçbir koşulda kimseyle paylaşılmaz; yardım eden kişi kartını değiştirebilir veya bilgini kaydedebilir.",
+    "isaretler": [
+     "kisisel_bilgi"
+    ]
+   },
+   {
+    "metin": "Kimseye söyleme, bankayı kartın arkasındaki numaradan ara",
+    "sonuc": "guvenli",
+    "geriBildirim": "Doğru yol: PIN asla paylaşılmaz. Sorun varsa kartın arkasındaki resmî numaradan bankayı ara.",
+    "isaretler": []
+   }
+  ],
+  "yorum": "İşaret: PIN hiçbir zaman başkasına söylenmez."
+ }
+]

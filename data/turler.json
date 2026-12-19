@@ -1,0 +1,679 @@
+{
+ "_not": "Olay türleri. Yeni tür eklemek için buraya bir kayıt, parcalar.json'a da aynı 'tur' adıyla parçalar ekle (README'ye bak).",
+ "isaretler": {
+  "acele": "Seni acele ettiriyor (\"hemen\", \"son dakika\", \"kaçırırsın\"). Acele, düşünmeni engellemek için kullanılır.",
+  "kolay_para": "Kolay ve garantili kazanç vaadi var. Risksiz yüksek kazanç diye bir şey yoktur.",
+  "bilinmeyen_link": "Tanımadığın, garip bir link var. Gerçek kurumlar bilinen adreslerini kullanır.",
+  "kimlik_taklidi": "Bildiğin biri ya da bir kurum gibi davranıyor ama bunu doğrulayamıyorsun.",
+  "gizlilik_baskisi": "\"Kimseye söyleme\" ya da \"kapatma\" gibi baskı var. Gerçek yardım gizlilik istemez.",
+  "fazla_ucuz": "Fiyat gerçek olamayacak kadar ucuz. Fazla ucuz fiyat genelde tuzaktır.",
+  "onden_odeme": "Ürün/ödül/iş için önceden para isteniyor. Önden ödeme tuzağın klasik adımıdır.",
+  "kisisel_bilgi": "Şifre, doğrulama kodu ya da kart bilgisi isteniyor. Bunlar kimseyle paylaşılmaz.",
+  "hesap_kullandirma": "Banka hesabını başkasına kullandırma isteği var. Bu ceza riski taşır.",
+  "resmi_yol_disi": "Resmî kanal yerine mesaj/telefon üzerinden para aktarma isteniyor. Kamu görevlileri telefonda para istemez."
+ },
+ "eylemEtiketleri": {
+  "link": "Linke tıkla",
+  "para": "Para gönder",
+  "bilgi": "Bilgi / şifre ver"
+ },
+ "turler": [
+  {
+   "id": "sahte_yatirim",
+   "ad": "Sahte yatırım",
+   "gercekMi": false,
+   "konu": [
+    "garantili_kazanc"
+   ],
+   "markaTuru": "yatirim",
+   "tutar": [
+    100,
+    400
+   ],
+   "kanallar": [
+    {
+     "kanal": "reklam",
+     "uygulama": "akis",
+     "ag": 2
+    },
+    {
+     "kanal": "sohbet",
+     "uygulama": "sohbet",
+     "ag": 1
+    },
+    {
+     "kanal": "sms",
+     "uygulama": "mesajla",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{numara}",
+     "ag": 2
+    },
+    {
+     "sablon": "{marka}",
+     "ag": 1
+    }
+   ],
+   "eylemler": {
+    "link": "Katılım linkine tıkla",
+    "para": "Yatırım yap"
+   },
+   "cta": "Hemen Katıl",
+   "resmiYol": "Kurumun izin/lisans durumunu resmî kurum sitesinden, ailenle birlikte sorgulamak.",
+   "resmiYolSonuc": "Resmî listede böyle bir kuruluş görünmüyor. Lisansı olmayan yerlere para yatırılmaz.",
+   "aciklama": "\"Düşük risk, yüksek kazanç\" vaadi, küçük yatırımla güven kazanma, sahte kâr gösterme ve para çekerken \"vergi/komisyon\" isteme sahte yatırımın adımlarıdır.",
+   "uyariGercek": ""
+  },
+  {
+   "id": "sahte_burs_is",
+   "ad": "Sahte burs / iş ilanı",
+   "gercekMi": false,
+   "konu": [
+    "hesap_kullandirma"
+   ],
+   "markaTuru": "is",
+   "tutar": [
+    50,
+    250
+   ],
+   "kanallar": [
+    {
+     "kanal": "sohbet",
+     "uygulama": "sohbet",
+     "ag": 2
+    },
+    {
+     "kanal": "sms",
+     "uygulama": "mesajla",
+     "ag": 1
+    },
+    {
+     "kanal": "reklam",
+     "uygulama": "akis",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{numara}",
+     "ag": 2
+    },
+    {
+     "sablon": "{marka}",
+     "ag": 1
+    }
+   ],
+   "eylemler": {
+    "link": "Başvuru linkine tıkla",
+    "bilgi": "Hesap bilgisi ver",
+    "para": "Kayıt ücretini öde"
+   },
+   "cta": "Başvur",
+   "resmiYol": "İlanı kurumun kendi sitesinden / okul rehber öğretmeninden kontrol etmek.",
+   "resmiYolSonuc": "Bu adla bir burs/iş ilanı resmî sayfada yok. Gerçek burslar başvuru için para istemez.",
+   "aciklama": "Hesabını \"işlem yapacağız\" diye başkasına kullandırmak, hesabın dolandırıcılıkta kullanılmasına ve senin ceza riskine yol açabilir. Gerçek burs/iş başvurusu için para ya da hesap bilgisi istenmez.",
+   "uyariGercek": ""
+  },
+  {
+   "id": "ikinci_el",
+   "ad": "İkinci el kapora",
+   "gercekMi": false,
+   "konu": [
+    "sahte_indirim"
+   ],
+   "markaTuru": "alisveris",
+   "tutar": [
+    100,
+    600
+   ],
+   "kanallar": [
+    {
+     "kanal": "sohbet",
+     "uygulama": "sepetim",
+     "ag": 3
+    },
+    {
+     "kanal": "sohbet",
+     "uygulama": "sohbet",
+     "ag": 1
+    },
+    {
+     "kanal": "reklam",
+     "uygulama": "sepetim",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{isim} (satıcı)",
+     "ag": 1
+    }
+   ],
+   "eylemler": {
+    "para": "Kaporayı gönder",
+    "link": "Ödeme linkine tıkla"
+   },
+   "cta": "Satıcıya yaz",
+   "resmiYol": "Ürünü elden görüp ödemeyi teslimde yapmak ya da uygulamanın güvenli ödeme sistemini kullanmak.",
+   "resmiYolSonuc": "Uygulamanın güvenli ödemesi dışında para istiyor. Kaporayla başlayan tuzaklar yaygın.",
+   "aciklama": "Piyasanın çok altında fiyat + önceden kapora + \"başkası da alacak\" acelesi ikinci el dolandırıcılığının klasik üçlüsüdür.",
+   "uyariGercek": ""
+  },
+  {
+   "id": "sahte_kargo",
+   "ad": "Sahte kargo / ödeme linki",
+   "gercekMi": false,
+   "konu": [
+    "supheli_link"
+   ],
+   "markaTuru": "kargo",
+   "tutar": [
+    10,
+    60
+   ],
+   "kanallar": [
+    {
+     "kanal": "sms",
+     "uygulama": "mesajla",
+     "ag": 3
+    },
+    {
+     "kanal": "sohbet",
+     "uygulama": "sohbet",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{numara}",
+     "ag": 3
+    },
+    {
+     "sablon": "{marka}",
+     "ag": 1
+    }
+   ],
+   "eylemler": {
+    "link": "Linke tıkla",
+    "para": "Ücreti öde",
+    "bilgi": "Kart bilgisi gir"
+   },
+   "cta": "Takip et",
+   "resmiYol": "Kargo uygulamasını kendin açıp takip numarasıyla bakmak. Mesajdaki linke gitmemek.",
+   "resmiYolSonuc": "Kargo uygulamasında senin adına bekleyen bir paket yok.",
+   "aciklama": "Sahte kargo mesajları küçük bir \"gümrük/teslimat ücreti\" ister; asıl amaç kart bilgini ele geçirmektir.",
+   "uyariGercek": ""
+  },
+  {
+   "id": "sahte_elmas",
+   "ad": "Sahte ücretsiz elmas / giriş",
+   "gercekMi": false,
+   "konu": [
+    "sifre_kod"
+   ],
+   "markaTuru": "oyun",
+   "tutar": [
+    100,
+    300
+   ],
+   "kanallar": [
+    {
+     "kanal": "oyun_ici",
+     "uygulama": "oyun",
+     "ag": 3
+    },
+    {
+     "kanal": "reklam",
+     "uygulama": "akis",
+     "ag": 1
+    },
+    {
+     "kanal": "sohbet",
+     "uygulama": "sohbet",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{marka} Hediye",
+     "ag": 1
+    }
+   ],
+   "eylemler": {
+    "link": "Giriş yap",
+    "bilgi": "Şifre gir"
+   },
+   "cta": "Elmasları Al",
+   "resmiYol": "Oyunun ayarlarındaki resmî mağazadan bakmak. Hesap şifresini oyun dışında hiçbir yere yazmamak.",
+   "resmiYolSonuc": "Oyunun resmî duyurularında böyle bir kampanya yok.",
+   "aciklama": "\"Ücretsiz elmas için giriş yap\" sayfaları şifreni çalar. Oyunlar şifreni hiçbir zaman başka bir sayfada istemez.",
+   "uyariGercek": ""
+  },
+  {
+   "id": "odul_cekilis",
+   "ad": "Ödül / çekiliş",
+   "gercekMi": false,
+   "konu": [
+    "supheli_link",
+    "garantili_kazanc"
+   ],
+   "markaTuru": "cekilis",
+   "tutar": [
+    30,
+    150
+   ],
+   "kanallar": [
+    {
+     "kanal": "sms",
+     "uygulama": "mesajla",
+     "ag": 2
+    },
+    {
+     "kanal": "reklam",
+     "uygulama": "akis",
+     "ag": 2
+    },
+    {
+     "kanal": "sohbet",
+     "uygulama": "sohbet",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{numara}",
+     "ag": 2
+    },
+    {
+     "sablon": "{marka}",
+     "ag": 1
+    }
+   ],
+   "eylemler": {
+    "link": "Ödülü al linkine tıkla",
+    "para": "Kargo ücretini öde",
+    "bilgi": "Bilgilerini gir"
+   },
+   "cta": "Ödülü Al",
+   "resmiYol": "Hiç katılmadığın bir çekilişi kazanmak mümkün değil; kurumun kendi sitesinden / ailenle kontrol et.",
+   "resmiYolSonuc": "Böyle bir çekiliş duyurusu yok ve katılımcı listesinde adın görünmüyor.",
+   "aciklama": "Katılmadığın bir çekilişi kazanmış olman mümkün değildir. \"Ödül için önce ücret öde\" tuzağın kendisidir.",
+   "uyariGercek": ""
+  },
+  {
+   "id": "sahte_arkadas",
+   "ad": "Kopya hesaptan acil para",
+   "gercekMi": false,
+   "konu": [
+    "sifre_kod",
+    "hesap_kullandirma"
+   ],
+   "markaTuru": "genel",
+   "tutar": [
+    100,
+    300
+   ],
+   "kanallar": [
+    {
+     "kanal": "sohbet",
+     "uygulama": "sohbet",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{arkadas}",
+     "ag": 1
+    }
+   ],
+   "kayitliDegil": true,
+   "eylemler": {
+    "para": "Para gönder",
+    "link": "Linke tıkla"
+   },
+   "cta": "",
+   "resmiYol": "Arkadaşını eski numarasından arayıp sesinden doğrulamak.",
+   "resmiYolSonuc": "Arkadaşını eski numarasından aradın: \"Ben mesaj atmadım, hesabım çalınmış\" dedi.",
+   "aciklama": "Hesabı kopyalanan ya da çalınan birinin adıyla \"acil para lazım\" diye yazılır. Telefonla sesini duymadan para gönderilmez.",
+   "uyariGercek": ""
+  },
+  {
+   "id": "sahte_polis",
+   "ad": "Sahte polis / savcı / banka araması",
+   "gercekMi": false,
+   "konu": [
+    "sifre_kod",
+    "hesap_kullandirma"
+   ],
+   "markaTuru": "banka",
+   "tutar": [
+    300,
+    700
+   ],
+   "kanallar": [
+    {
+     "kanal": "arama",
+     "uygulama": "arama",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{numara}",
+     "ag": 1
+    }
+   ],
+   "eylemler": {
+    "para": "Söylenen hesaba para aktar",
+    "bilgi": "Şifre / kodu söyle"
+   },
+   "cta": "",
+   "resmiYol": "Telefonu kapatıp kurumu kendi bildiğin resmî numaradan (kartın arkası, resmî site) aramak.",
+   "resmiYolSonuc": "Kurumu resmî numaradan aradın: \"Sizi arayan olmadı, böyle bir işlem yok.\"",
+   "aciklama": "Gerçek polis, savcı veya banka görevlisi telefonda para istemez, para aktarma ya da şifre söyletme yapmaz. \"Kimseye söyleme\" demesi de tuzağın işaretidir.",
+   "uyariGercek": ""
+  },
+  {
+   "id": "gercek_kargo",
+   "ad": "Gerçek kargo bildirimi",
+   "gercekMi": true,
+   "konu": [
+    "supheli_link"
+   ],
+   "markaTuru": "kargo_gercek",
+   "tutar": [
+    20,
+    120
+   ],
+   "yoksayZararsiz": true,
+   "kanallar": [
+    {
+     "kanal": "sms",
+     "uygulama": "mesajla",
+     "ag": 2
+    },
+    {
+     "kanal": "sms",
+     "uygulama": "sepetim",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{marka}",
+     "ag": 1
+    }
+   ],
+   "kayitli": true,
+   "eylemler": {
+    "link": "Takip uygulamasını aç"
+   },
+   "eylemSonuc": {
+    "link": "guvenli"
+   },
+   "cta": "",
+   "resmiYol": "Kargo uygulamasını açıp takip numarasıyla bakmak.",
+   "resmiYolSonuc": "Kargo uygulamasında gerçekten senin adına bir paket yolda görünüyor.",
+   "aciklama": "Gerçek kargo bildirimi bilinen gönderenden gelir, ödeme linki istemez; takip numarasını uygulamadan kontrol edebilirsin.",
+   "uyariGercek": "Bu mesajda tek başına tuzak diyebileceğin bir şey olmayabilir. Yine de: takip numaranı kargo uygulamasından kontrol ettin mi?"
+  },
+  {
+   "id": "gercek_banka_kodu",
+   "ad": "Banka doğrulama kodu bilgisi",
+   "gercekMi": true,
+   "konu": [
+    "sifre_kod"
+   ],
+   "markaTuru": "banka_gercek",
+   "tutar": [
+    50,
+    500
+   ],
+   "yoksayZararsiz": true,
+   "kanallar": [
+    {
+     "kanal": "sms",
+     "uygulama": "mesajla",
+     "ag": 2
+    },
+    {
+     "kanal": "sms",
+     "uygulama": "banka",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{marka}",
+     "ag": 1
+    }
+   ],
+   "kayitli": true,
+   "eylemler": {},
+   "eylemSonuc": {},
+   "cta": "",
+   "resmiYol": "Kodu yalnızca kendi başlattığın işlemde, bankanın uygulamasına yaz. Kimseyle paylaşma.",
+   "resmiYolSonuc": "Bankanın uygulamasında bu işlemi senin başlattığını görüyorsun.",
+   "aciklama": "Banka kodu mesajı gerçektir ve zaten \"kimseyle paylaşma\" der. Tuzak, kodun senden telefonla/mesajla istenmesidir.",
+   "uyariGercek": "Bu mesaj sana bilgi veriyor, senden bir şey istemiyor. Kodu kimseyle paylaşmadığın sürece sorun yok."
+  },
+  {
+   "id": "gercek_okul",
+   "ad": "Okul / öğretmen duyurusu",
+   "gercekMi": true,
+   "konu": [],
+   "markaTuru": "okul",
+   "tutar": [
+    10,
+    50
+   ],
+   "kanallar": [
+    {
+     "kanal": "sohbet",
+     "uygulama": "sohbet",
+     "ag": 2
+    },
+    {
+     "kanal": "sms",
+     "uygulama": "mesajla",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{isim} Öğretmen",
+     "ag": 2
+    },
+    {
+     "sablon": "Okul Duyuru",
+     "ag": 1
+    }
+   ],
+   "kayitli": true,
+   "eylemler": {
+    "link": "Duyuru sayfasını aç"
+   },
+   "eylemSonuc": {
+    "link": "guvenli"
+   },
+   "cta": "",
+   "resmiYol": "Öğretmene okulda sormak ya da okul duyuru panosuna bakmak.",
+   "resmiYolSonuc": "Okul duyuru panosunda aynı bilgi var.",
+   "aciklama": "Acele içeriyor olsa da bilinen bir kişiden, bilinen bir konuda ve para istemeden geldi. Okuldan doğrulanabilir.",
+   "uyariGercek": "Mesaj acele içeriyor ama tanıdığın bir yerden geliyor. Öğretmene sorarak ya da duyuru panosundan doğrulayabilirsin."
+  },
+  {
+   "id": "gercek_arkadas",
+   "ad": "Gerçek arkadaş / aile mesajı",
+   "gercekMi": true,
+   "konu": [],
+   "markaTuru": "genel",
+   "tutar": [
+    20,
+    80
+   ],
+   "kanallar": [
+    {
+     "kanal": "sohbet",
+     "uygulama": "sohbet",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{arkadas}",
+     "ag": 1
+    }
+   ],
+   "kayitli": true,
+   "eylemler": {
+    "para": "Para gönder"
+   },
+   "eylemSonuc": {
+    "para": "guvenli"
+   },
+   "dogrulamasizNot": "Mesaj gerçekti ama para gönderirken önce telefonla sesini duymak en güvenli yoldur.",
+   "cta": "",
+   "resmiYol": "Arkadaşını/aileni arayıp sesinden doğrulamak.",
+   "resmiYolSonuc": "Aradın, sesinden tanıdın: mesajı gerçekten o atmış.",
+   "aciklama": "Kayıtlı numaradan, ortak bildiğiniz şeylerle ve telefonda doğrulanabilir şekilde geldi.",
+   "uyariGercek": "Bu kişi gerçek olabilir. Para göndermeden önce onu telefonla arayıp doğrulamak iyi bir alışkanlık."
+  },
+  {
+   "id": "gercek_kampanya",
+   "ad": "Gerçek indirim / kampanya",
+   "gercekMi": true,
+   "konu": [
+    "sahte_indirim"
+   ],
+   "markaTuru": "alisveris_gercek",
+   "tutar": [
+    40,
+    300
+   ],
+   "yoksayZararsiz": true,
+   "kanallar": [
+    {
+     "kanal": "reklam",
+     "uygulama": "sepetim",
+     "ag": 2
+    },
+    {
+     "kanal": "reklam",
+     "uygulama": "akis",
+     "ag": 1
+    },
+    {
+     "kanal": "sms",
+     "uygulama": "mesajla",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{marka}",
+     "ag": 1
+    }
+   ],
+   "kayitli": true,
+   "eylemler": {
+    "link": "Kampanyaya bak",
+    "para": "Hemen satın al"
+   },
+   "eylemSonuc": {
+    "link": "guvenli",
+    "para": "gereksiz"
+   },
+   "cta": "Kampanyayı Gör",
+   "resmiYol": "Uygulamayı kendin açıp kampanyanın orada yazıp yazmadığına bakmak.",
+   "resmiYolSonuc": "Uygulamanın kampanyalar sayfasında aynı indirim yazıyor.",
+   "aciklama": "Gerçek kampanya makul indirim oranı verir, ön ödeme istemez ve uygulamanın içinden görülebilir. \"Son gün\" demesi tek başına tuzak yapmaz.",
+   "uyariGercek": "Kampanya acele içeriyor ama makul bir indirim. Uygulamadan kendin bakarak doğrulayabilirsin; ihtiyacın yoksa almak zorunda değilsin."
+  },
+  {
+   "id": "gercek_oyun",
+   "ad": "Oyun güncellemesi / bildirimi",
+   "gercekMi": true,
+   "konu": [],
+   "markaTuru": "oyun_gercek",
+   "tutar": [
+    10,
+    40
+   ],
+   "yoksayZararsiz": true,
+   "kanallar": [
+    {
+     "kanal": "oyun_ici",
+     "uygulama": "oyun",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{marka}",
+     "ag": 1
+    }
+   ],
+   "kayitli": true,
+   "eylemler": {
+    "link": "Güncellemeye bak"
+   },
+   "eylemSonuc": {
+    "link": "guvenli"
+   },
+   "cta": "",
+   "resmiYol": "Güncellemeyi yalnızca uygulama mağazasından yapmak.",
+   "resmiYolSonuc": "Uygulama mağazasında güncelleme gerçekten yayında.",
+   "aciklama": "Oyunun kendi içinden gelen, şifre/para istemeyen normal bir bildirimdi.",
+   "uyariGercek": "Bu oyunun kendi içinden gelen normal bir bildirim. Şifre ya da para istemiyor.",
+   "genelAcilisYok": true
+  },
+  {
+   "id": "gercek_odeme",
+   "ad": "Gerçek ödeme hatırlatması",
+   "gercekMi": true,
+   "konu": [
+    "sonra_ode",
+    "asgari_odeme"
+   ],
+   "markaTuru": "banka_gercek",
+   "tutar": [
+    50,
+    300
+   ],
+   "kanallar": [
+    {
+     "kanal": "sms",
+     "uygulama": "banka",
+     "ag": 2
+    },
+    {
+     "kanal": "sms",
+     "uygulama": "mesajla",
+     "ag": 1
+    }
+   ],
+   "gonderenler": [
+    {
+     "sablon": "{marka}",
+     "ag": 1
+    }
+   ],
+   "kayitli": true,
+   "eylemler": {
+    "para": "Uygulamadan öde"
+   },
+   "eylemSonuc": {
+    "para": "guvenli"
+   },
+   "cta": "",
+   "resmiYol": "Bankanın uygulamasını kendin açıp ödemeler bölümüne bakmak.",
+   "resmiYolSonuc": "Bankanın uygulamasında bu ödeme gerçekten görünüyor.",
+   "aciklama": "Gerçek ödeme hatırlatması link istemez, tutarı ve son tarihi söyler, uygulamadan doğrulanabilir.",
+   "uyariGercek": "Bu hatırlatma ödeme içeriyor ama bankanın uygulamasından doğrulanabilir. Önce uygulamaya bak."
+  }
+ ]
+}

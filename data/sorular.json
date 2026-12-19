@@ -1,0 +1,632 @@
+[
+ {
+  "id": "enflasyon_1",
+  "konu": "enflasyon",
+  "konuAd": "Enflasyon",
+  "soru": "Enflasyon yükselirse genelde ne olur?",
+  "secenekler": [
+   "Aynı parayla daha az şey alınır",
+   "Aynı parayla daha çok şey alınır",
+   "Fiyatlar hiç değişmez"
+  ],
+  "dogru": 0,
+  "aciklama": "Enflasyon, fiyatların genel olarak artmasıdır; paranın alım gücü düşer.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "enflasyon_2",
+  "konu": "enflasyon",
+  "konuAd": "Enflasyon",
+  "soru": "Cep harçlığın 100 TL ve fiyatlar %10 artarsa ne olur?",
+  "secenekler": [
+   "Aynı şeyleri almak için yaklaşık 110 TL gerekir",
+   "Aynı şeyleri 90 TL’ye alırsın",
+   "Hiçbir şey değişmez"
+  ],
+  "dogru": 0,
+  "aciklama": "Fiyatlar %10 artınca aynı sepet için %10 fazla para gerekir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "enflasyon_3",
+  "konu": "enflasyon",
+  "konuAd": "Enflasyon",
+  "soru": "Para yastık altında durursa enflasyonda ne olur?",
+  "secenekler": [
+   "Alım gücü zamanla azalır",
+   "Alım gücü artar",
+   "Para kendiliğinden çoğalır"
+  ],
+  "dogru": 0,
+  "aciklama": "Fiyatlar artarken para aynı kalırsa alabildiğin şey azalır.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "enflasyon_4",
+  "konu": "enflasyon",
+  "konuAd": "Enflasyon",
+  "soru": "Enflasyon neyi ölçer?",
+  "secenekler": [
+   "Mal ve hizmet fiyatlarındaki genel artışı",
+   "Sadece altın fiyatını",
+   "Sadece maaşları"
+  ],
+  "dogru": 0,
+  "aciklama": "Enflasyon fiyatların genel seviyesindeki değişimi gösterir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "enflasyon_5",
+  "konu": "enflasyon",
+  "konuAd": "Enflasyon",
+  "soru": "\"Geçen yıl 50 TL’ye aldığım ürün bu yıl 70 TL\" cümlesi neyi anlatır?",
+  "secenekler": [
+   "Fiyat artışını (enflasyon etkisini)",
+   "Ürünün kalitesinin arttığını",
+   "Paranın değerlendiğini"
+  ],
+  "dogru": 0,
+  "aciklama": "Aynı ürün için daha çok ödemek fiyat artışına işaret eder.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "faiz_1",
+  "konu": "faiz",
+  "konuAd": "Faiz üstüne faiz",
+  "soru": "Bileşik faiz ne demektir?",
+  "secenekler": [
+   "Faizin de faiz kazanması",
+   "Faizin hiç işlememesi",
+   "Sadece ana paranın faiz kazanması"
+  ],
+  "dogru": 0,
+  "aciklama": "Bileşik faizde kazanılan faiz de ana paraya eklenir, o da faiz getirir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "faiz_2",
+  "konu": "faiz",
+  "konuAd": "Faiz üstüne faiz",
+  "soru": "Borcunu ödemezsen faiz ne yapabilir?",
+  "secenekler": [
+   "Borca eklenip büyüyebilir",
+   "Kendiliğinden silinir",
+   "Borç küçülür"
+  ],
+  "dogru": 0,
+  "aciklama": "Gecikmede faiz işler ve borç zamanla büyüyebilir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "faiz_3",
+  "konu": "faiz",
+  "konuAd": "Faiz üstüne faiz",
+  "soru": "Uzun vadede küçük tasarruf neden değerli olabilir?",
+  "secenekler": [
+   "Faiz kazancı birikerek büyüyebilir",
+   "Para kendiliğinden azalır",
+   "Hiçbir getirisi olmaz"
+  ],
+  "dogru": 0,
+  "aciklama": "Düzenli biriken küçük paralar zamanla büyüyebilir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "faiz_4",
+  "konu": "faiz",
+  "konuAd": "Faiz üstüne faiz",
+  "soru": "Aynı borçta faiz oranı yüksekse ne olur?",
+  "secenekler": [
+   "Geri ödenecek toplam tutar artar",
+   "Toplam tutar azalır",
+   "Hiçbir şey değişmez"
+  ],
+  "dogru": 0,
+  "aciklama": "Yüksek faiz toplam geri ödemeyi artırır.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "faiz_5",
+  "konu": "faiz",
+  "konuAd": "Faiz üstüne faiz",
+  "soru": "Faiz oranı yüksek olan bir borcu ne yapmak mantıklıdır?",
+  "secenekler": [
+   "Mümkünse önce onu kapatmak",
+   "Hiç düşünmemek",
+   "Daha yüksek faizli borç eklemek"
+  ],
+  "dogru": 0,
+  "aciklama": "Pahalı borcu öncelikle kapatmak toplam maliyeti düşürür.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "kredikarti_1",
+  "konu": "kredikarti",
+  "konuAd": "Kredi kartı asgari ödeme",
+  "soru": "Kredi kartında sadece asgari ödemeyi yaparsan ne olur?",
+  "secenekler": [
+   "Kalan borca faiz işler",
+   "Borç silinir",
+   "Faiz işlemez"
+  ],
+  "dogru": 0,
+  "aciklama": "Asgari ödeme borcun küçük bir kısmıdır; kalan tutara faiz uygulanır.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "kredikarti_2",
+  "konu": "kredikarti",
+  "konuAd": "Kredi kartı asgari ödeme",
+  "soru": "Kredi kartı harcaması gerçekte nedir?",
+  "secenekler": [
+   "Bankadan ödünç alınmış paradır",
+   "Bedava paradır",
+   "Hediye puandır"
+  ],
+  "dogru": 0,
+  "aciklama": "Kartla harcanan para sonradan bankaya ödenmesi gereken borçtur.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "kredikarti_3",
+  "konu": "kredikarti",
+  "konuAd": "Kredi kartı asgari ödeme",
+  "soru": "Kart limiti ne anlama gelir?",
+  "secenekler": [
+   "Bankanın borç olarak izin verdiği üst sınırdır",
+   "Cebindeki gerçek paradır",
+   "Ücretsiz harcama hakkıdır"
+  ],
+  "dogru": 0,
+  "aciklama": "Limit, kullanabileceğin borç üst sınırıdır; kendi paran değildir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "kredikarti_4",
+  "konu": "kredikarti",
+  "konuAd": "Kredi kartı asgari ödeme",
+  "soru": "Ekstre borcunun tamamını son günde ödersen ne olur?",
+  "secenekler": [
+   "Genelde faiz ödemezsin",
+   "Her zaman faiz ödersin",
+   "Borç ikiye katlanır"
+  ],
+  "dogru": 0,
+  "aciklama": "Ekstre borcunun tamamı zamanında ödenirse faiz genelde uygulanmaz.",
+  "kontrol_gerekli": true
+ },
+ {
+  "id": "kredikarti_5",
+  "konu": "kredikarti",
+  "konuAd": "Kredi kartı asgari ödeme",
+  "soru": "Kart borcunu geciktirmenin sonucu hangisi olabilir?",
+  "secenekler": [
+   "Gecikme faizi ve kayıt sorunları",
+   "Bankadan ödül kazanmak",
+   "Borcun silinmesi"
+  ],
+  "dogru": 0,
+  "aciklama": "Gecikme faiz ve ek maliyet doğurabilir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sonraode_1",
+  "konu": "sonraode",
+  "konuAd": "\"Sonra öde\" hizmetleri",
+  "soru": "\"Şimdi al, sonra öde\" hizmeti aslında nedir?",
+  "secenekler": [
+   "Ertelenmiş bir borçtur",
+   "Ücretsiz hediyedir",
+   "Bağıştır"
+  ],
+  "dogru": 0,
+  "aciklama": "Sonra ödenecek tutar borçtur; zamanında ödenmezse ek maliyet çıkabilir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sonraode_2",
+  "konu": "sonraode",
+  "konuAd": "\"Sonra öde\" hizmetleri",
+  "soru": "\"Sonra öde\" ile alışveriş yapmadan önce ne düşünmelisin?",
+  "secenekler": [
+   "Ödeme günü bu parayı verebilecek miyim?",
+   "Sadece ürünün rengi",
+   "Herkes alıyor mu"
+  ],
+  "dogru": 0,
+  "aciklama": "Önce geri ödeme gücünü düşünmek gerekir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sonraode_3",
+  "konu": "sonraode",
+  "konuAd": "\"Sonra öde\" hizmetleri",
+  "soru": "Taksit sayısı artınca ne olabilir?",
+  "secenekler": [
+   "Toplam maliyet genelde artar",
+   "Ürün bedava olur",
+   "Faiz kalkar"
+  ],
+  "dogru": 0,
+  "aciklama": "Uzun vade çoğunlukla toplam ödemeyi artırır.",
+  "kontrol_gerekli": true
+ },
+ {
+  "id": "sonraode_4",
+  "konu": "sonraode",
+  "konuAd": "\"Sonra öde\" hizmetleri",
+  "soru": "\"Sonra öde\" ile birçok şey alınca risk nedir?",
+  "secenekler": [
+   "Borçların birikip ödenememesi",
+   "Hiçbir risk yoktur",
+   "Harçlığın artması"
+  ],
+  "dogru": 0,
+  "aciklama": "Küçük borçlar birleşince yönetmek zorlaşabilir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sonraode_5",
+  "konu": "sonraode",
+  "konuAd": "\"Sonra öde\" hizmetleri",
+  "soru": "Ertelenmiş ödeme sana ne kazandırır?",
+  "secenekler": [
+   "Sadece zaman; borç yine durur",
+   "Para kazandırır",
+   "Borcu siler"
+  ],
+  "dogru": 0,
+  "aciklama": "Ödeme sadece ileri tarihe kayar, borç ortadan kalkmaz.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sahteindirim_1",
+  "konu": "sahteindirim",
+  "konuAd": "Sahte indirim ve geri sayım",
+  "soru": "\"Son 5 dakika!\" sayacı bazen ne için kullanılır?",
+  "secenekler": [
+   "Acele ettirip düşünmeni azaltmak için",
+   "Her zaman gerçek bitiş süresidir",
+   "Seni korumak için"
+  ],
+  "dogru": 0,
+  "aciklama": "Sahte aciliyet, düşünmeden almayı sağlamak için sık kullanılır.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sahteindirim_2",
+  "konu": "sahteindirim",
+  "konuAd": "Sahte indirim ve geri sayım",
+  "soru": "Fiyat önce yükseltilip sonra \"indirim\" yapılırsa ne olur?",
+  "secenekler": [
+   "İndirim gerçek olmayabilir",
+   "Her zaman çok ucuzdur",
+   "Kalite artar"
+  ],
+  "dogru": 0,
+  "aciklama": "Önce artırılan fiyat üzerinden yapılan indirim yanıltıcı olabilir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sahteindirim_3",
+  "konu": "sahteindirim",
+  "konuAd": "Sahte indirim ve geri sayım",
+  "soru": "\"Stokta son 1 ürün!\" yazısını gördün; en iyisi ne?",
+  "secenekler": [
+   "Fiyatı başka yerlerle karşılaştırmak",
+   "Hemen almak",
+   "Arkadaşlarına söylememek"
+  ],
+  "dogru": 0,
+  "aciklama": "Karşılaştırmak, acele baskısına karşı iyi bir yoldur.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sahteindirim_4",
+  "konu": "sahteindirim",
+  "konuAd": "Sahte indirim ve geri sayım",
+  "soru": "Piyasadan çok ucuz bir ürün gördün. Ne yaparsın?",
+  "secenekler": [
+   "Satıcıyı ve ürünü araştırırım",
+   "Hemen öderim",
+   "Satıcıya şifremi veririm"
+  ],
+  "dogru": 0,
+  "aciklama": "Fazla ucuz fiyat sahtelik ya da dolandırıcılık işareti olabilir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sahteindirim_5",
+  "konu": "sahteindirim",
+  "konuAd": "Sahte indirim ve geri sayım",
+  "soru": "Gerçek bir indirimi nasıl anlayabilirsin?",
+  "secenekler": [
+   "Önceki fiyatı ve diğer satıcıları kontrol ederek",
+   "Yazı büyükse gerçektir",
+   "Sayaç varsa gerçektir"
+  ],
+  "dogru": 0,
+  "aciklama": "Fiyat geçmişi ve karşılaştırma sahte indirimi ortaya çıkarır.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "link_1",
+  "konu": "link",
+  "konuAd": "Şüpheli linkler",
+  "soru": "Bilinmeyen bir göndericiden gelen linke ne yapmalısın?",
+  "secenekler": [
+   "Tıklamadan resmî uygulama/siteden kontrol etmeliyim",
+   "Hemen tıklamalıyım",
+   "Arkadaşlara yollamalıyım"
+  ],
+  "dogru": 0,
+  "aciklama": "Bilinmeyen linkler sahte sayfaya götürebilir; resmî yoldan kontrol en güvenlisidir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "link_2",
+  "konu": "link",
+  "konuAd": "Şüpheli linkler",
+  "soru": "Linkin adresi marka adına çok benziyorsa ama garipse ne olabilir?",
+  "secenekler": [
+   "Sahte site olabilir",
+   "Her zaman resmî sitedir",
+   "Reklamdır, zararsızdır"
+  ],
+  "dogru": 0,
+  "aciklama": "Marka adına benzeyen garip adresler sahte siteler için kullanılır.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "link_3",
+  "konu": "link",
+  "konuAd": "Şüpheli linkler",
+  "soru": "Sahte bir sayfada şifre girersen ne olabilir?",
+  "secenekler": [
+   "Şifren başkasının eline geçebilir",
+   "Hiçbir şey olmaz",
+   "Hesabın güçlenir"
+  ],
+  "dogru": 0,
+  "aciklama": "Sahte sayfalar girilen bilgileri toplar.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "link_4",
+  "konu": "link",
+  "konuAd": "Şüpheli linkler",
+  "soru": "Kısaltılmış (örn. kısa link) bir adres neden riskli olabilir?",
+  "secenekler": [
+   "Gideceği yeri gizler",
+   "Hep daha güvenlidir",
+   "Telefonu hızlandırır"
+  ],
+  "dogru": 0,
+  "aciklama": "Kısa linkte gerçek adres görünmez.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "link_5",
+  "konu": "link",
+  "konuAd": "Şüpheli linkler",
+  "soru": "Mesajdaki \"doğrula\" butonuna yerine ne yapılabilir?",
+  "secenekler": [
+   "Uygulamayı kendin açıp bildirimi kontrol etmek",
+   "Butona basmak",
+   "Şifreyi cevap yazmak"
+  ],
+  "dogru": 0,
+  "aciklama": "Resmî uygulamayı kendin açmak güvenli doğrulama yoludur.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "garanti_1",
+  "konu": "garanti",
+  "konuAd": "Garantili kazanç vaadi",
+  "soru": "\"Garantili %50 kazanç\" diyen biri hakkında ne düşünmelisin?",
+  "secenekler": [
+   "Yüksek ve garantili kazanç vaadi dolandırıcılık işareti olabilir",
+   "Mutlaka doğrudur",
+   "Kesin zengin eder"
+  ],
+  "dogru": 0,
+  "aciklama": "Gerçek yatırımlarda kazanç garanti edilemez; garanti vaadi uyarı işaretidir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "garanti_2",
+  "konu": "garanti",
+  "konuAd": "Garantili kazanç vaadi",
+  "soru": "Kazanç ne kadar yüksek vaat edilirse risk genelde...",
+  "secenekler": [
+   "Daha yüksek olur",
+   "Daha düşük olur",
+   "Sıfır olur"
+  ],
+  "dogru": 0,
+  "aciklama": "Yüksek getiri vaadi çoğunlukla yüksek risk demektir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "garanti_3",
+  "konu": "garanti",
+  "konuAd": "Garantili kazanç vaadi",
+  "soru": "\"Bu fırsat sadece sana, kimseye söyleme\" cümlesi neyi gösterir?",
+  "secenekler": [
+   "Gizlilik baskısı; dolandırıcılık işareti olabilir",
+   "Güvenilir olduğunu",
+   "Resmî bir duyuruyu"
+  ],
+  "dogru": 0,
+  "aciklama": "Gizlilik isteyen vaatler genelde sahtedir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "garanti_4",
+  "konu": "garanti",
+  "konuAd": "Garantili kazanç vaadi",
+  "soru": "Para yatırmadan önce neye bakmalısın?",
+  "secenekler": [
+   "Kurumun resmî kaydı ve izni var mı",
+   "Sadece reklamın güzelliğine",
+   "Arkadaşın paylaştı mı"
+  ],
+  "dogru": 0,
+  "aciklama": "Resmî kayıt ve izin kontrolü şarttır.",
+  "kontrol_gerekli": true
+ },
+ {
+  "id": "garanti_5",
+  "konu": "garanti",
+  "konuAd": "Garantili kazanç vaadi",
+  "soru": "Ünlü biri \"bu sistemle kazandım\" diyorsa ne yapmalısın?",
+  "secenekler": [
+   "Sahte olabilir, kaynağı kontrol etmeliyim",
+   "Hemen para yatırırım",
+   "Hesabımı paylaşırım"
+  ],
+  "dogru": 0,
+  "aciklama": "Ünlü adı kullanılarak yapılan sahte reklamlar yaygındır.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "hesapkullandir_1",
+  "konu": "hesapkullandir",
+  "konuAd": "Hesabını başkasına kullandırma",
+  "soru": "Biri \"hesabına para gelecek, sen bize ver, komisyon al\" derse ne yapmalısın?",
+  "secenekler": [
+   "Reddetmeliyim, bu suça karışmama yol açabilir",
+   "Kabul etmeliyim",
+   "Hesabımın şifresini vermeliyim"
+  ],
+  "dogru": 0,
+  "aciklama": "Hesabını başkasına kullandırmak sorumluluk ve hukuki risk doğurabilir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "hesapkullandir_2",
+  "konu": "hesapkullandir",
+  "konuAd": "Hesabını başkasına kullandırma",
+  "soru": "Hesabına gelen bilmediğin parayı çok hızlı başkasına göndermek ne olabilir?",
+  "secenekler": [
+   "Suç gelirinin aklanmasına yardım sayılabilir",
+   "Güvenli bir hizmettir",
+   "Bankaya yardımdır"
+  ],
+  "dogru": 0,
+  "aciklama": "Bilmeden de olsa bu tür işlemler ciddi sorun yaratabilir.",
+  "kontrol_gerekli": true
+ },
+ {
+  "id": "hesapkullandir_3",
+  "konu": "hesapkullandir",
+  "konuAd": "Hesabını başkasına kullandırma",
+  "soru": "\"Kolay iş: hesabını kirala\" ilanı nedir?",
+  "secenekler": [
+   "Dolandırıcılık işareti olabilir",
+   "Resmî iş fırsatıdır",
+   "Burs desteğidir"
+  ],
+  "dogru": 0,
+  "aciklama": "Hesap kiralama, suçlular için kullanılan bir yöntemdir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "hesapkullandir_4",
+  "konu": "hesapkullandir",
+  "konuAd": "Hesabını başkasına kullandırma",
+  "soru": "Banka hesabı kimin sorumluluğundadır?",
+  "secenekler": [
+   "Hesap sahibinin",
+   "Hesabı kullananın",
+   "Kimsenin"
+  ],
+  "dogru": 0,
+  "aciklama": "Hesaptaki işlemlerden hesap sahibi sorumlu tutulabilir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "hesapkullandir_5",
+  "konu": "hesapkullandir",
+  "konuAd": "Hesabını başkasına kullandırma",
+  "soru": "Sahte işe girişin bir işareti hangisidir?",
+  "secenekler": [
+   "Para ya da hesap bilgisi istenmesi",
+   "Resmî mülakat yapılması",
+   "Sözleşme imzalanması"
+  ],
+  "dogru": 0,
+  "aciklama": "Gerçek işverenler hesap bilgisi veya ön ödeme istemez.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sifre_1",
+  "konu": "sifre",
+  "konuAd": "Şifre ve doğrulama kodu paylaşımı",
+  "soru": "Doğrulama kodunu kime verebilirsin?",
+  "secenekler": [
+   "Hiç kimseye",
+   "Bankanın arayan çalışanına",
+   "Öğretmene"
+  ],
+  "dogru": 0,
+  "aciklama": "Doğrulama kodları kişiseldir; kurumlar bunu telefonda istemez.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sifre_2",
+  "konu": "sifre",
+  "konuAd": "Şifre ve doğrulama kodu paylaşımı",
+  "soru": "Bankadan aradığını söyleyen biri şifreni isterse ne yaparsın?",
+  "secenekler": [
+   "Telefonu kapatıp bankayı kartın arkasındaki numaradan ararım",
+   "Şifreyi söylerim",
+   "Kod isterim"
+  ],
+  "dogru": 0,
+  "aciklama": "Bankalar şifre istemez; kendin arayarak doğrula.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sifre_3",
+  "konu": "sifre",
+  "konuAd": "Şifre ve doğrulama kodu paylaşımı",
+  "soru": "Güçlü bir şifre hangisidir?",
+  "secenekler": [
+   "Uzun ve tahmin edilmesi zor olan",
+   "Doğum tarihin",
+   "123456"
+  ],
+  "dogru": 0,
+  "aciklama": "Uzun ve karışık şifreler daha güvenlidir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sifre_4",
+  "konu": "sifre",
+  "konuAd": "Şifre ve doğrulama kodu paylaşımı",
+  "soru": "Aynı şifreyi her yerde kullanmak neden riskli?",
+  "secenekler": [
+   "Biri ele geçirirse hepsi tehlikeye girer",
+   "Hiç riski yok",
+   "Şifre yıpranır"
+  ],
+  "dogru": 0,
+  "aciklama": "Bir hesaptan sızan şifre diğerlerinde denenir.",
+  "kontrol_gerekli": false
+ },
+ {
+  "id": "sifre_5",
+  "konu": "sifre",
+  "konuAd": "Şifre ve doğrulama kodu paylaşımı",
+  "soru": "Arkadaşın \"kod gelecek, söyle\" derse ne yaparsın?",
+  "secenekler": [
+   "Önce onu başka yoldan arayıp doğrularım",
+   "Hemen söylerim",
+   "Şifremi de söylerim"
+  ],
+  "dogru": 0,
+  "aciklama": "Hesabı ele geçirilmiş biri taklit edilebilir; sesiyle doğrula.",
+  "kontrol_gerekli": false
+ }
+]
