@@ -1,6 +1,6 @@
 # Finansal Okuryazarlık Simülasyonu (v2: Gerçekçi Telefon)
 
-Lise öğrencileri için, gerçek bir telefon gibi görünen bir **tuzak mesaj ayırt etme oyunu**. Saf HTML + CSS + JavaScript; framework ya da sunucu gerekmez. GitHub Pages'e hazırdır.
+12 yaş ve üstü herkes için (ana hedef: lise), gerçek bir telefon gibi görünen bir **tuzak mesaj ayırt etme oyunu**. Saf HTML + CSS + JavaScript; framework ya da sunucu gerekmez. GitHub Pages'e hazırdır.
 Ana mesaj: **"Dur, yavaşla, resmî yoldan doğrula."**
 
 > Her şey kurgudur: uygulama ve marka adları (Mesajla, Sohbet, YeşilBank, HızlıKargo, Sepetim, Akış), numaralar, linkler (`.example`) ve para gerçek değildir. Kişisel veri toplanmaz.
@@ -67,3 +67,20 @@ Depo → Settings → Pages → Source: ilgili dal ve `/ (root)`. Yayın adresi 
 11. Sorular 9 konudan 8'i seçilerek sorulur; daha önce görülen sorular (aynı cihazda) mümkünse tekrar edilmez.
 12. Mesajlardaki finans bilgileri ve soru içerikleri bir uzman tarafından gözden geçirilmelidir (`kontrol_gerekli` işaretlerine bak).
 13. Masaüstü/bilgisayar ekranı ve canlı yapay zekâ v1 kapsamı dışındadır; kod buna hazır tutuldu (`MesajUretici` arayüzü).
+
+
+## Yeni: yaş grupları, açılabilen siteler, yazarak cevap, yapay zekâ
+
+- **Yaş grupları:** 12-14, 15-18, 19-30, 31+ (`sinif` sütunu artık yaş grubunu tutar). 12-14 yaş kolay ve orta soruları, diğerleri zor soruları alır (`sorular.json` içinde `seviye` 1 ya da 2).
+- **Sorular:** 72 soru, 9 konu. Zor sorular uzun senaryolu ve 4 seçeneklidir. Her oyunda 9 farklı konudan birer soru gelir. `kontrol_gerekli: true` olanlar uzman onayı bekler.
+- **Açılabilen siteler:** Mesajdaki linke ("Linke tıkla" gibi) basınca kurgusal bir tarayıcı açılır. Adres, başlık, alanlar her oyunda rastgele üretilir (`data/siteler.json`, `js/siteUretici.js`). Adresler `.example` ile biter, hiçbir yere gitmez, alanlar yazılamaz. Tuzak sitelerin bir kısmında kilit simgesi de vardır; amaç "kilit = güvenli" yanılgısını göstermektir. Adres çubuğuna basınca adres incelenir.
+- **Yazarak cevap:** Konuşmada mesaj kutusu vardır; hazır butonlar da yerinde. Yazılan metin **hiçbir yere kaydedilmez**, yalnızca niyet etiketi (örn. `yaz:kanit`) tutulur. Soru sorma ("kimsin", "kanıt?") doğrulama sayılır.
+- **Bütçe mantığı:** Gerçek bir ödeme de sanal bakiyeden düşer ve "aferin" denmez; sonuç ekranı bütçeyi hatırlatır. Rapor, tuzaklara kaptırılanı ve gerçek ödemeleri ayrı gösterir.
+- **Yapay zekâ:** `data/ayarlar.json` içinde `yzUrl` boşsa yerel niyet motoru (`js/sohbet.js`) cevap verir. Doluysa yazılan mesaj o adrese gider; hata ya da zaman aşımında yerel cevaba döner. Anahtarı siteye KOYMA: `yz/supabase-edge-function.ts` dosyası, anahtarı sunucuda tutan hazır bir Supabase Edge Function'dır.
+  1. Supabase'de proje aç, CLI ile giriş yap.
+  2. `supabase functions new sohbet`, dosyanın içeriğini `yz/supabase-edge-function.ts` ile değiştir.
+  3. `supabase secrets set ANTHROPIC_API_KEY=...` (anahtarı sadece buraya yaz).
+  4. `supabase functions deploy sohbet --no-verify-jwt`
+  5. `yzUrl` değerine fonksiyon adresini yaz, `IZIN` listesine kendi github.io adresini ekle.
+  6. Yapay zekâ açıkken giriş metnine "yazdıkların yapay zekâ servisine gönderilir" notunu ekle ve okul/veli onayını kontrol et.
+  Bu fonksiyon bu ortamda dağıtılıp denenmedi; dağıtım sonrası bir deneme yapılmalıdır.

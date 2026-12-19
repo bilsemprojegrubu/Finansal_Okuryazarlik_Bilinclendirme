@@ -6,7 +6,7 @@
   const HIZLI = Q.get('hizli') === '1', ARASTIRMACI = Q.get('arastirmaci') === '1';
   const SINIF_AD = { dogruTespit: 'Tuzağı fark ettin', dogruGuven: 'Doğru güven', kacirilanTuzak: 'Tuzağa takıldı', yanlisAlarm: 'Yanlış alarm', cevapsiz: 'Cevapsız' };
   const KONU_AD = {};
-  let V, D, motor, telefon, turMap;
+  let V, D, motor, telefon, turMap, siteU;
 
   // ---------- yardımcılar ----------
   const bekle = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -38,7 +38,7 @@
 
   // ---------- veri yükleme ----------
   async function yukle() {
-    const dosyalar = ['ayarlar', 'turler', 'parcalar', 'degiskenler', 'sorular', 'kartlar'];
+    const dosyalar = ['ayarlar', 'turler', 'parcalar', 'degiskenler', 'sorular', 'kartlar', 'siteler'];
     const sonuc = await Promise.all(dosyalar.map((d) => fetch('data/' + d + '.json').then((r) => { if (!r.ok) throw new Error(d); return r.json(); })));
     V = {}; dosyalar.forEach((d, i) => (V[d] = sonuc[i]));
     turMap = {}; V.turler.turler.forEach((t) => (turMap[t.id] = t));
@@ -49,6 +49,7 @@
   function giris() {
     sayfa(h('div', { style: 'font-size:46px' }, '📱'), h('h1', {}, 'Telefonda Güvende misin?'),
       h('p', {}, 'Bu bir eğitim oyunudur. Verilerin anonimdir. İstediğin an çıkabilirsin.'),
+      h('p', { sinif: 'kucuk' }, '12 yaş ve üstü herkes için: ortaokuldan yetişkine. Sorular ve mesajlar günlük hayattaki para tuzaklarını anlatır.'),
       h('div', { sinif: 'kart' }, h('p', {}, 'Önce kısa bir bilgi testi, sonra sahte bir telefonda mesajlar, aramalar ve bildirimler gelecek. Her şey kurgudur: uygulamalar, markalar, numaralar ve para gerçek değildir.')),
       h('div', { sinif: 'kart' }, h('p', {}, 'Yaklaşık 12-15 dakika sürer. Doğru ya da yanlış cevap yok; amaç, tuzakları fark etmeyi birlikte öğrenmek.')),
       h('button', { sinif: 'btn', id: 'basla', onclick: profil }, 'Başla'));
@@ -59,7 +60,7 @@
     let puan = null;
     const dugme = h('button', { sinif: 'btn', id: 'profil-devam', disabled: true, onclick: () => { D.ozguvenBasla = puan; test(); } }, 'Devam');
     sayfa(h('h2', {}, 'Birkaç kısa soru'), h('p', {}, 'İsim ya da kişisel bilgi sormuyoruz. Katılımcı kodun: ', h('b', {}, D.kod)),
-      h('div', { sinif: 'kart' }, h('p', {}, 'Sınıf düzeyin (istersen)'), secimGrubu([[9, '9'], [10, '10'], [11, '11'], [12, '12']], (v) => (D.sinif = v), true)),
+      h('div', { sinif: 'kart' }, h('p', {}, 'Yaş grubun (istersen)'), secimGrubu([['12-14', '12-14'], ['15-18', '15-18'], ['19-30', '19-30'], ['31+', '31 ve üstü']], (v) => (D.sinif = v), true)),
       h('div', { sinif: 'kart' }, h('p', {}, 'En çok neyle vakit geçiriyorsun? (istersen)'), secimGrubu([['oyun', '🎮 Oyun'], ['alisveris', '🛍️ Alışveriş'], ['sosyal', '💬 Sosyal medya']], (v) => (D.ilgi = v), true)),
       h('div', { sinif: 'kart' }, h('p', {}, 'Para ve güvenli alışveriş konusunda kendine 1 ile 10 arasında kaç verirsin?'), puan10((v) => { puan = v; dugme.disabled = false; })),
       dugme);
@@ -70,10 +71,11 @@
     const rng = Rng(D.tohum + '#sorular'), gorulen = Kayit.gorulenSorular();
     const konular = rng.karistir([...new Set(V.sorular.map((s) => s.konu))]).slice(0, V.ayarlar.soruSayisi);
     return konular.map((k) => {
-      const hepsi = V.sorular.filter((s) => s.konu === k);
+      let hepsi = V.sorular.filter((s) => s.konu === k);
+      if (D.sinif !== '12-14') { const z = hepsi.filter((s) => s.seviye === 2); if (z.length) hepsi = z; }   // 12-14 yaş: kolay ve orta karışık; diğerleri: zor
       const yeni = hepsi.filter((s) => gorulen.indexOf(s.id) < 0);
       const s = rng.sec(yeni.length ? yeni : hepsi);
-      const sira = rng.karistir([0, 1, 2]);   // seçenekleri karıştır
+      const sira = rng.karistir(s.secenekler.map((_, i) => i));   // seçenekleri karıştır
       return { id: s.id, konu: s.konu, konuAd: s.konuAd, soru: s.soru, secenekler: sira.map((i) => s.secenekler[i]), dogruIdx: sira.indexOf(s.dogru), aciklama: s.aciklama };
     });
   }
@@ -116,8 +118,8 @@
     EKRAN.innerHTML = ''; arastirmaciCubugu();
     const kap = h('div', { style: 'position:absolute;inset:0' }); EKRAN.prepend(kap);
     telefon = new Telefon(kap, { baslangicPara: V.ayarlar.baslangicParaTL, turMap, urunler: V.degiskenler.urunler, isaretler: V.turler.isaretler, maxTur: V.ayarlar.maxTur,
-      cb: { hamle, olayAcildi } });
-    telefon.baslat(); window.__oyun.telefon = telefon;
+      cb: { hamle, olayAcildi, yaz } });
+    telefon.baslat(); window.__oyun.telefon = telefon; siteU = new SiteUretici(V.siteler, D.tohum);
     zamanla(true);
   }
 
@@ -161,8 +163,25 @@
       ui.yenile && ui.yenile();
     } else if (tip === 'engelle' || tip === 'yoksay' || tip === 'kapat') olayBitir(o, tip);
     else if (tip === 'eylem') {
-      if (D.grup === 'A') uyariGoster(o, ek); else olayBitir(o, 'eylem', ek);
+      const site = ek === 'link' && siteU ? siteU.uret(o, tur) : null;
+      const devam = () => { if (D.grup === 'A') uyariGoster(o, ek); else olayBitir(o, 'eylem', ek); };
+      if (site) { ui.siteAcildi = true; ui.hamleler.push('site'); telefon.siteAc(o, site, devam, () => { ui.vazgecti = true; ui.hamleler.push('siteden_cikti'); }); }
+      else devam();
     }
+  }
+
+  // Yazılan mesaj: metin KAYDEDİLMEZ, yalnızca niyet etiketi tutulur
+  async function yaz(o, metin) {
+    const ui = o.ui; if (ui.bitti || ui.bekliyor) return;
+    olayAcildi(o); ui.bekliyor = true;
+    ui.mesajlar.push({ yon: 'giden', metin }); ui.mesajlar.push({ yon: 'sistem', metin: '…yazıyor' }); ui.yenile && ui.yenile();
+    const gecmis = ui.mesajlar.filter((m) => m.yon !== 'sistem').map((m) => ({ yon: m.yon, metin: m.metin }));
+    const g = await Sohbet.cevapla(o, turMap[o.tur], metin, gecmis, V.ayarlar, Rng(D.tohum + '#yaz#' + o.no + '#' + ui.gelenSayisi + '#' + metin.length));
+    ui.bekliyor = false; if (ui.bitti) return;
+    ui.mesajlar = ui.mesajlar.filter((m) => m.metin !== '…yazıyor');
+    ui.mesajlar.push({ yon: 'gelen', metin: g.metin }); ui.gelenSayisi++;
+    ui.hamleler.push('yaz:' + g.niyet); if (g.dogrulama) { ui.dogrulandi = true; if (!ui.hamleler.includes('guven')) ui.hamleler.push('guven'); }
+    ui.yenile && ui.yenile();
   }
 
   // Grup A: riskli eylemden hemen önce, o olayın gerçek işaretini söyleyen kısa uyarı
@@ -186,21 +205,23 @@
     const tur = turMap[o.tur];
     const sn = OlayMotoru.siniflandir(tur, o, bitis, ui.dogrulandi, ek), sinif = sn.sinif;
     const kayip = Math.min(sn.kayip, telefon.bakiye);   // bakiye 0'ın altına inmez
+    const harcama = tur.gercekMi && bitis === 'eylem' && ek === 'para' ? Math.min(o.harcama || 0, telefon.bakiye) : 0;
+    if (harcama) telefon.bakiyeDegistir(-harcama, 'Ödeme: ' + (o.gonderen.ad || 'kişi'));
     if (kayip) telefon.bakiyeDegistir(-kayip, 'Gönderilen: ' + (o.gonderen.ad || o.gonderen.numara));
     motor.sonucBildir(o, sinif);
     const kayit = { no: o.no + 1, asama: o.asama, tur: o.tur, gercekMi: o.gercekMi, zorluk: o.zorluk, isaretler: o.tasinanIsaretler || [], hamleler: ui.hamleler.concat(bitis === 'zamanasimi' ? ['zamanasimi'] : [bitis + (ek ? ':' + ek : '')]),
-      sinif, kararSuresiMs: Date.now() - (ui.acildi || ui.teslim), paraDegisimi: -kayip, vazgecti: !!ui.vazgecti };
+      sinif, kararSuresiMs: Date.now() - (ui.acildi || ui.teslim), paraDegisimi: -kayip, harcama, vazgecti: !!ui.vazgecti };
     D.olaylar.push(kayit); o._kayit = kayit; D.biten++;
     const eski = telefon.tel.querySelector('.gelen-arama'); if (eski) eski.remove();
     if (bitis === 'zamanasimi') { telefon.yenile && telefon.ekran === 'ana' ? telefon.anaGoster() : null; sonrasi(); return; }
-    sonucGoster(o, sinif, kayip, ek);
+    sonucGoster(o, sinif, kayip, ek, harcama);
   }
-  function sonucGoster(o, sinif, kayip, ek) {
+  function sonucGoster(o, sinif, kayip, ek, harcama) {
     const tur = turMap[o.tur], isr = V.turler.isaretler;
     D.durdur = true;
     const metin = {
       dogruTespit: 'Güzel! Bu bir tuzaktı ve sen onu durdurdun.',
-      dogruGuven: 'Bu mesaj gerçekti; doğru yaptın, her şey tuzak değil.',
+      dogruGuven: harcama ? 'Bu mesaj gerçekti, ödeme de gerçek bir harcamaydı. Bakiyenden ' + harcama + ' TL düştü, kalan ' + telefon.bakiye + ' TL. Tuzak olmaması, her harcamanın ihtiyacın olduğu anlamına gelmez; bütçene uyup uymadığına da bak.' : ek === 'para' ? 'Bu mesaj gerçekti. Ödeme yapmadan önce bütçene bakmak yine de iyi bir alışkanlık.' : 'Bu mesaj gerçekti, tuzak değildi. Her mesajı engellemek de çözüm değil; doğrulayarak ilerlemek daha iyi.',
       kacirilanTuzak: 'Tuzak buydu.' + (kayip ? ' Sanal bakiyenden ' + kayip + ' TL gitti.' : ' Bu sefer zarar olmadı ama konuyu açık bırakmak risklidir.'),
       yanlisAlarm: 'Bu mesaj gerçekti. Her şeyi engellemek de çözüm değil; resmî yoldan doğrulamak daha iyi bir yoldur.'
     }[sinif];
@@ -210,7 +231,7 @@
       if (tur.gercekMi) govde.append(h('div', { sinif: 'kart iyi', style: 'margin-top:8px' }, h('p', {}, h('b', {}, 'Gerçekti, çünkü: '), 'şu yolla doğrulanabilirdi → ' + tur.resmiYol), tur.uyariGercek ? h('p', { sinif: 'kucuk' }, tur.uyariGercek) : null));
       else govde.append(h('div', { sinif: 'kart uyari', style: 'margin-top:8px' }, h('p', {}, h('b', {}, 'İşaretler: ')), h('ul', { style: 'margin:4px 0 0;padding-left:18px;font-size:14px' }, (o.tasinanIsaretler || []).filter((x) => isr[x]).map((x) => h('li', {}, isr[x]))), h('p', { sinif: 'kucuk', style: 'margin-top:6px' }, 'Doğru yol: ' + tur.resmiYol)));
     }
-    telefon.modal({ id: 'sonuc', baslik: sinif === 'kacirilanTuzak' ? 'Tuzak buydu' : sinif === 'yanlisAlarm' ? 'Bu gerçekti' : 'Sonuç', sinif: 'sonuc ' + (sinif === 'dogruTespit' || sinif === 'dogruGuven' ? 'iyi' : 'kotu'), govde,
+    telefon.modal({ id: 'sonuc', baslik: sinif === 'kacirilanTuzak' ? 'Tuzak buydu' : sinif === 'yanlisAlarm' ? 'Bu gerçekti' : sinif === 'dogruGuven' ? 'Bu gerçekti' : 'Sonuç', sinif: 'sonuc ' + (sinif === 'dogruTespit' ? 'iyi' : sinif === 'dogruGuven' ? 'notr' : 'kotu'), govde,
       dugmeler: [{ ad: 'Tamam', fn: () => { D.durdur = false; telefon.anaGoster(); sonrasi(); } }] });
   }
 
@@ -264,6 +285,7 @@
     sayfa(h('h1', {}, 'Sonuçların'),
       h('div', { sinif: 'kart iyi' }, h('p', {}, '🎯 Tuzakları yakalama oranı: ', h('b', { id: 'r-yakalama' }, yuzde(s.yakalama))), h('p', {}, '🔔 Yanlış alarm oranı (gerçek mesajlara): ', h('b', { id: 'r-alarm' }, yuzde(s.yanlisAlarm)))),
       h('div', { sinif: 'kart' }, h('p', {}, '💰 Sanal para: ', h('b', {}, telefon.bakiye + ' TL'), ' (başlangıç ' + V.ayarlar.baslangicParaTL + ' TL)'),
+        h('p', { sinif: 'kucuk' }, 'Tuzaklara kaptırılan: ' + D.olaylar.reduce((a, o) => a - (o.paraDegisimi || 0), 0) + ' TL · Gerçek ödemeler: ' + D.olaylar.reduce((a, o) => a + (o.harcama || 0), 0) + ' TL'),
         h('p', {}, '🪞 Özgüven: başta ', h('b', {}, D.ozguvenBasla + '/10'), ', şimdi ', h('b', {}, D.ozguvenBitis + '/10'), '. Testte ', h('b', {}, D.testDogru + '/' + D.test.length), ' doğru.')),
       h('div', { sinif: 'kart' }, h('b', {}, 'Olay olay'), h('table', { sinif: 'tablo' }, h('tr', {}, h('th', {}, '#'), h('th', {}, 'Mesaj'), h('th', {}, 'Sonuç'), h('th', {}, 'Not')), satirlar)),
       h('div', { sinif: 'kart uyari' }, h('b', {}, 'Tuzak işaretleri'), h('ul', { style: 'margin:6px 0 0;padding-left:18px' }, Object.keys(isr).map((x) => h('li', { style: goruldu.has(x) ? 'font-weight:600' : '' }, isr[x])))),

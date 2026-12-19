@@ -30,7 +30,7 @@
     "ton": "r",
     "isaret": [],
     "zorluk": 1,
-    "metin": "Sayın kullanıcı,",
+    "metin": "Duyuru:",
     "kanal": [
      "sms",
      "sohbet",
@@ -42,7 +42,7 @@
     "ton": "r",
     "isaret": [],
     "zorluk": 2,
-    "metin": "Değerli müşterimiz,",
+    "metin": "Bilgilendirme:",
     "kanal": [
      "sms",
      "sohbet",
@@ -90,7 +90,7 @@
     "ton": "r",
     "isaret": [],
     "zorluk": 3,
-    "metin": "Sayın müşterimiz,",
+    "metin": "Merhabalar,",
     "kanal": [
      "sms",
      "sohbet",
@@ -392,7 +392,7 @@
     "ton": "r",
     "isaret": [],
     "zorluk": 2,
-    "metin": "Sayın oyuncu,",
+    "metin": "Merhaba,",
     "kanal": [
      "oyun_ici"
     ]

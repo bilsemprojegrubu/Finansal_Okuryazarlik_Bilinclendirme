@@ -3,10 +3,13 @@
   "toplamOlay": 18,
   "cekirdekOlay": 8,
   "gercekOrani": 0.45,
-  "aralikSn": [10, 40],
+  "aralikSn": [
+    10,
+    40
+  ],
   "baslangicParaTL": 1000,
-  "soruSayisi": 8,
-  "maxTur": 4,
+  "soruSayisi": 9,
+  "maxTur": 8,
   "olayZamanAsimiSn": 120,
   "benzerlikEsigi": 0.5,
   "maxDeneme": 10,
@@ -15,26 +18,95 @@
   "turArdisikMax": 2,
   "baslangicSeviye": 2,
   "zorlukDagilimi": {
-    "1": {"1": 0.6, "2": 0.3, "3": 0.1},
-    "2": {"1": 0.2, "2": 0.6, "3": 0.2},
-    "3": {"1": 0.1, "2": 0.3, "3": 0.6}
+    "1": {
+      "1": 0.6,
+      "2": 0.3,
+      "3": 0.1
+    },
+    "2": {
+      "1": 0.2,
+      "2": 0.6,
+      "3": 0.2
+    },
+    "3": {
+      "1": 0.1,
+      "2": 0.3,
+      "3": 0.6
+    }
   },
-  "adaptifCarpan": {"eminYanlis": 3, "yanlisEminDegil": 2, "ilgiAlani": 1.5, "sonIkiOlay": 0.2},
+  "adaptifCarpan": {
+    "eminYanlis": 3,
+    "yanlisEminDegil": 2,
+    "ilgiAlani": 1.5,
+    "sonIkiOlay": 0.2
+  },
   "karsitTipOlasiligi": 0.8,
   "seviyeYukselmeSerisi": 2,
   "cekirdekDizisi": [
-    {"tur": "sahte_kargo",   "zorluk": 1, "isaretler": ["bilinmeyen_link","acele"]},
-    {"tur": "gercek_kargo",  "zorluk": 1, "isaretler": []},
-    {"tur": "sahte_yatirim", "zorluk": 2, "isaretler": ["kolay_para"]},
-    {"tur": "gercek_okul",   "zorluk": 2, "isaretler": ["acele"]},
-    {"tur": "sahte_arkadas", "zorluk": 2, "isaretler": ["kimlik_taklidi"]},
-    {"tur": "gercek_banka_kodu", "zorluk": 2, "isaretler": []},
-    {"tur": "sahte_polis",   "zorluk": 3, "isaretler": ["kimlik_taklidi"]},
-    {"tur": "gercek_arkadas","zorluk": 3, "isaretler": []}
+    {
+      "tur": "sahte_kargo",
+      "zorluk": 1,
+      "isaretler": [
+        "bilinmeyen_link",
+        "acele"
+      ]
+    },
+    {
+      "tur": "gercek_kargo",
+      "zorluk": 1,
+      "isaretler": []
+    },
+    {
+      "tur": "sahte_yatirim",
+      "zorluk": 2,
+      "isaretler": [
+        "kolay_para"
+      ]
+    },
+    {
+      "tur": "gercek_okul",
+      "zorluk": 2,
+      "isaretler": [
+        "acele"
+      ]
+    },
+    {
+      "tur": "sahte_arkadas",
+      "zorluk": 2,
+      "isaretler": [
+        "kimlik_taklidi"
+      ]
+    },
+    {
+      "tur": "gercek_banka_kodu",
+      "zorluk": 2,
+      "isaretler": []
+    },
+    {
+      "tur": "sahte_polis",
+      "zorluk": 3,
+      "isaretler": [
+        "kimlik_taklidi"
+      ]
+    },
+    {
+      "tur": "gercek_arkadas",
+      "zorluk": 3,
+      "isaretler": []
+    }
   ],
   "ilgiAlanlari": {
-    "oyun": ["oyun"],
-    "alisveris": ["sepetim"],
-    "sosyal": ["akis", "sohbet"]
-  }
+    "oyun": [
+      "oyun"
+    ],
+    "alisveris": [
+      "sepetim"
+    ],
+    "sosyal": [
+      "akis",
+      "sohbet"
+    ]
+  },
+  "yzUrl": "",
+  "yzZamanAsimiSn": 8
 }

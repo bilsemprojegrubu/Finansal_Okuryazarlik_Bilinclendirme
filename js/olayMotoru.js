@@ -64,7 +64,8 @@
     // Kaçırılırsa kaybedilecek sanal para
     const t = this.uretici.turMap[olay.tur];
     const r = Rng(this.tohum + '#kayip#' + olay.no);
-    olay.kayip = t.gercekMi ? 0 : Math.round(r.tam(t.tutar[0], t.tutar[1]) / 5) * 5;
+    const tt = Math.round(r.tam(t.tutar[0], t.tutar[1]) / 5) * 5;
+    olay.kayip = t.gercekMi ? 0 : tt; olay.harcama = t.gercekMi ? tt : 0;   // gerçek ödeme de bütçeden düşer
     tg.push({ tur: olay.tur, gercekMi: olay.gercekMi });
     return olay;
   };

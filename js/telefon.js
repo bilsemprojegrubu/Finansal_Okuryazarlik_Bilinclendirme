@@ -62,7 +62,7 @@
     const s = this.saat();
     this.durum.innerHTML = '';
     this.durum.append(h('span', { id: 'durum-saat' }, s),
-      h('span', { sinif: 'sag' }, h('button', { sinif: 'ses', 'aria-label': 'Sesi aç/kapat', onclick: () => { this.ses = !this.ses; this.saatGuncelle(); } }, this.ses ? '🔔' : '🔕'), h('span', {}, '▂▄▆'), h('span', { sinif: 'pil' })));
+      h('span', { sinif: 'sag' }, h('button', { sinif: 'ses', 'aria-label': 'Sesi aç/kapat', onclick: () => { this.ses = !this.ses; this.saatGuncelle(); } }, this.ses ? '🔔' : '🔕'), h('span', { sinif: 'sinyal', 'aria-label': 'Çekim gücü' }, h('i'), h('i'), h('i'), h('i')), h('span', { sinif: 'ag' }, '5G'), h('span', { sinif: 'pil' })));
     const k = document.getElementById('kilit-saat'); if (k) k.textContent = s;
   };
   P.durumRengi = function (koyu) { this.durum.classList.toggle('koyu', !!koyu); this.ev.classList.toggle('koyu', !!koyu); };
@@ -251,7 +251,7 @@
     l.push({ tip: 'engelle', ad: arama ? 'Kapat ve numarayı bildir' : reklam ? 'Reklamı bildir' : 'Engelle / Bildir', sinif: 'ml' });
     l.push({ tip: 'yoksay', ad: arama ? 'Kapat' : 'Yoksay', sinif: 'ml' });
     Object.keys(tur.eylemler || {}).forEach((k) => l.push({ tip: 'eylem', ek: k, ad: tur.eylemler[k], sinif: 'eylem' }));
-    if (ui.hamleler.some((x) => x === 'cevapla' || x === 'guven' || x === 'dogrula')) l.push({ tip: 'kapat', ad: 'Tamam, konuyu kapat', sinif: 'kapat' });
+    if (ui.hamleler.some((x) => x === 'cevapla' || x === 'guven' || x === 'dogrula' || x.indexOf('yaz:') === 0)) l.push({ tip: 'kapat', ad: 'Tamam, konuyu kapat', sinif: 'kapat' });
     return l;
   };
 
@@ -261,7 +261,8 @@
     const kap = h('div', { sinif: 'uyg-ekran skin-' + (skin === 'reklam' ? o.uygulama : skin), 'data-olay': o.no });
     const g = o.gonderen;
     const baslik = skin === 'arama'
-      ? h('div', { sinif: 'baslik' }, h('div', { sinif: 'av' }, '👤'), h('h3', {}, gonderenAd(o)), h('div', { sinif: 'alt', style: 'color:#94a3b8' }, 'Görüşme sürüyor…'))
+      ? h('div', { sinif: 'baslik' }, h('div', { sinif: 'av' }, '👤'), h('h3', {}, gonderenAd(o)), h('div', { sinif: 'alt', style: 'color:#94a3b8' }, 'Görüşme sürüyor…'),
+        h('button', { sinif: 'ara-kapat', 'data-hamle': 'yoksay', 'aria-label': 'Aramayı kapat', onclick: () => { this.sesDurdur(); this.cb.hamle(o, 'yoksay'); } }, '📞 Aramayı kapat'))
       : h('div', { sinif: 'baslik' }, h('button', { sinif: 'geri', 'aria-label': 'Geri', onclick: () => { const a = o.uygulama; this.uygGoster(a); } }, '‹'),
         h('div', { style: 'flex:1;min-width:0' }, h('h3', {}, gonderenAd(o)), h('div', { sinif: 'alt' }, g.rehberdeYok ? 'Rehberde kayıtlı değil · ' + g.numara : g.kayitli ? 'Kayıtlı kişi/kurum' : UYGULAMALAR[o.uygulama].ad)));
     const konusma = h('div', { sinif: 'konusma' });
@@ -273,13 +274,34 @@
       konusma.scrollTop = konusma.scrollHeight;
       hamleler.innerHTML = '';
       if (ui.bitti) return;
-      hamleler.append(h('div', { sinif: 'grup' }, 'Ne yapmak istersin?'));
+      if (this.cb.yaz && skin !== 'arama' && ui.gelenSayisi < (this.sec.maxTur || 4)) {
+        const gir = h('input', { type: 'text', maxlength: 160, placeholder: 'Mesajını yaz… (isim, numara, şifre yazma)', 'aria-label': 'Mesaj yaz' });
+        const yolla = () => { const t = gir.value.trim(); if (t) { gir.value = ''; this.cb.yaz(o, t); } };
+        gir.addEventListener('keydown', (e) => { if (e.key === 'Enter') yolla(); });
+        hamleler.append(h('div', { sinif: 'yaz' }, gir, h('button', { sinif: 'gonder', 'aria-label': 'Gönder', onclick: yolla }, '➤')));
+      }
+      hamleler.append(h('div', { sinif: 'grup' }, 'Ya da bir seçenek seç:'));
       this.hamleListesi(o).forEach((x) => hamleler.append(h('button', { sinif: x.sinif, 'data-hamle': x.tip + (x.ek ? ':' + x.ek : ''), onclick: () => this.cb.hamle(o, x.tip, x.ek) }, x.ad)));
     };
     ciz();
     this.yenile = null; o.ui.yenile = ciz;
     if (skin === 'arama') kap.append(baslik, konusma, hamleler); else kap.append(baslik, konusma, hamleler);
     this.degistir(kap, skin !== 'arama');
+  };
+
+  // ---- Sahte tarayıcı: link açılınca kurgusal site gösterilir ----
+  P.siteAc = function (o, site, onay, geri) {
+    const eski = this.tel.querySelector('.tarayici'); if (eski) eski.remove();
+    const adres = h('button', { sinif: 'adres', 'aria-label': 'Adresi incele', onclick: () => this.modal({ id: 'adres', baslik: 'Adres çubuğu', govde: h('div', {}, h('p', { sinif: 'kucuk' }, 'Bu adres kurgusaldır, hiçbir yere gitmez.'), h('p', { style: 'word-break:break-all;font-weight:700' }, site.adres), h('p', { sinif: 'kucuk', style: 'margin-top:8px' }, 'Kilit simgesi, sitenin güvenilir olduğunu tek başına göstermez. Adresin yazımına ve neden bu sayfaya geldiğine bak.')), dugmeler: [{ ad: 'Tamam' }] }) },
+      h('span', { sinif: 'kilit' }, site.kilit ? '🔒' : '⚠️'), h('span', { sinif: 'metin' }, site.adres));
+    const alanlar = h('div', { sinif: 'alanlar' });
+    site.alanlar.forEach((a) => alanlar.append(h('label', {}, h('span', {}, a), h('input', { type: 'text', disabled: true, placeholder: 'Örnek alan (hiçbir şey yazma)' }))));
+    const sayfaEl = h('div', { sinif: 'site' + (site.sahte ? ' sahte' : '') },
+      h('div', { sinif: 'ik' }, site.ikon), h('h2', {}, site.baslik), h('p', {}, site.alt), h('div', { sinif: 'site-ek' }, site.ek), alanlar,
+      h('button', { sinif: 'btn site-dugme', 'data-site': 'devam', onclick: () => { onay && onay(); } }, site.dugme),
+      h('p', { sinif: 'kucuk', style: 'text-align:center;margin-top:10px' }, 'Bu sayfa kurgudur. Gerçek bilgi yazma.'));
+    const t = h('div', { sinif: 'tarayici' }, h('div', { sinif: 'tbar' }, h('button', { sinif: 'geri', 'aria-label': 'Kapat', 'data-site': 'geri', onclick: () => { t.remove(); geri && geri(); } }, '✕'), adres), sayfaEl);
+    this.tel.append(t); return t;
   };
 
   // ---- Genel pencere ----
