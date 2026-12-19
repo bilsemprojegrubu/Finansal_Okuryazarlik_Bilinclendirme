@@ -298,7 +298,7 @@
     site.alanlar.forEach((a) => alanlar.append(h('label', {}, h('span', {}, a), h('input', { type: 'text', disabled: true, placeholder: 'Örnek alan (hiçbir şey yazma)' }))));
     const sayfaEl = h('div', { sinif: 'site' + (site.sahte ? ' sahte' : '') },
       h('div', { sinif: 'ik' }, site.ikon), h('h2', {}, site.baslik), h('p', {}, site.alt), h('div', { sinif: 'site-ek' }, site.ek), alanlar,
-      h('button', { sinif: 'btn site-dugme', 'data-site': 'devam', onclick: () => { onay && onay(); } }, site.dugme),
+      h('button', { sinif: 'btn site-dugme', 'data-site': 'devam', onclick: () => { const x = this.tel.querySelector('.tarayici'); if (x) x.remove(); onay && onay(); } }, site.dugme),
       h('p', { sinif: 'kucuk', style: 'text-align:center;margin-top:10px' }, 'Bu sayfa kurgudur. Gerçek bilgi yazma.'));
     const t = h('div', { sinif: 'tarayici' }, h('div', { sinif: 'tbar' }, h('button', { sinif: 'geri', 'aria-label': 'Kapat', 'data-site': 'geri', onclick: () => { t.remove(); geri && geri(); } }, '✕'), adres), sayfaEl);
     this.tel.append(t); return t;
