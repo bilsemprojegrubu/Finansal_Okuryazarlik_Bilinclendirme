@@ -1,0 +1,5432 @@
+{
+ "*": {
+  "acilis": [
+   {
+    "id": "genel.acilis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Merhaba,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İyi günler,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Sayın kullanıcı,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Değerli müşterimiz,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Günaydın,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İyi akşamlar,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.7",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Merhabalar,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.8",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Sayın müşterimiz,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.9",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Duyuru:",
+    "kanal": [
+     "reklam"
+    ]
+   },
+   {
+    "id": "genel.acilis.10",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Yeni!",
+    "kanal": [
+     "reklam"
+    ]
+   },
+   {
+    "id": "genel.acilis.11",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Selam,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.12",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Merhaba!",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.13",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Hey,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.14",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Selam, nasılsın?",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.15",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Merhaba, umarım iyisindir.",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.16",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Selamlar!",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.17",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Merhaba, rahatsız ediyorum.",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.18",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Selam, bir dakikanı alabilir miyim?",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.19",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Duydun mu?",
+    "kanal": [
+     "reklam"
+    ]
+   },
+   {
+    "id": "genel.acilis.20",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Müjde!",
+    "kanal": [
+     "reklam"
+    ]
+   },
+   {
+    "id": "genel.acilis.21",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Herkes bunu konuşuyor:",
+    "kanal": [
+     "reklam"
+    ]
+   },
+   {
+    "id": "genel.acilis.22",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bunu görmüş müydün?",
+    "kanal": [
+     "reklam"
+    ]
+   },
+   {
+    "id": "genel.acilis.23",
+    "ton": "a",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "DİKKAT!",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama",
+     "oyun_ici"
+    ]
+   },
+   {
+    "id": "genel.acilis.24",
+    "ton": "a",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Çok önemli!",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama",
+     "oyun_ici"
+    ]
+   },
+   {
+    "id": "genel.acilis.25",
+    "ton": "a",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Uyarı!",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama",
+     "oyun_ici"
+    ]
+   },
+   {
+    "id": "genel.acilis.26",
+    "ton": "a",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Dikkat edin,",
+    "kanal": [
+     "sms",
+     "sohbet",
+     "arama"
+    ]
+   },
+   {
+    "id": "genel.acilis.27",
+    "ton": "a",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "SON FIRSAT!",
+    "kanal": [
+     "reklam"
+    ]
+   },
+   {
+    "id": "genel.acilis.28",
+    "ton": "a",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "KAÇIRMA!",
+    "kanal": [
+     "reklam"
+    ]
+   },
+   {
+    "id": "genel.acilis.29",
+    "ton": "a",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Sadece bugün!",
+    "kanal": [
+     "reklam"
+    ]
+   },
+   {
+    "id": "genel.acilis.30",
+    "ton": "a",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Önemli hatırlatma:",
+    "kanal": [
+     "reklam",
+     "sms"
+    ]
+   },
+   {
+    "id": "genel.acilis.31",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Merhaba,",
+    "kanal": [
+     "oyun_ici"
+    ]
+   },
+   {
+    "id": "genel.acilis.32",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Selam,",
+    "kanal": [
+     "oyun_ici"
+    ]
+   },
+   {
+    "id": "genel.acilis.33",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Hey oyuncu,",
+    "kanal": [
+     "oyun_ici"
+    ]
+   },
+   {
+    "id": "genel.acilis.34",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Sayın oyuncu,",
+    "kanal": [
+     "oyun_ici"
+    ]
+   }
+  ]
+ },
+ "sahte_yatirim": {
+  "tanitim": [
+   {
+    "id": "sahte_yatirim.tanitim.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Ben {isim}, {marka} yatırım danışmanıyım."
+   },
+   {
+    "id": "sahte_yatirim.tanitim.2",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Adım {isim}, {marka} ekibinde portföy uzmanıyım."
+   },
+   {
+    "id": "sahte_yatirim.tanitim.3",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "{marka} yatırım topluluğundan {isim} ben."
+   },
+   {
+    "id": "sahte_yatirim.tanitim.4",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "{isim}, {marka} müşteri ilişkilerinden yazıyorum."
+   },
+   {
+    "id": "sahte_yatirim.tanitim.5",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ben {isim}, {marka} platformunda gönüllü rehberlik yapıyorum."
+   },
+   {
+    "id": "sahte_yatirim.tanitim.6",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{marka} genel müdür asistanı {isim} burada!"
+   }
+  ],
+  "baglam": [
+   {
+    "id": "sahte_yatirim.baglam.1",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 1,
+    "metin": "{marka} ile 1 haftada paranı İKİ KATINA çıkaran sistem açıldı."
+   },
+   {
+    "id": "sahte_yatirim.baglam.2",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "{marka} üzerinden küçük yatırımlarla günlük %{yuzde} getiri sağlayan bir sistem var."
+   },
+   {
+    "id": "sahte_yatirim.baglam.3",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "Bu hafta {marka} ile yatırım yapan {sayi} kişi kazancını çekti."
+   },
+   {
+    "id": "sahte_yatirim.baglam.4",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 3,
+    "metin": "{marka} yeni açtığı fonla düşük riskle düzenli kazanç hedefliyor."
+   },
+   {
+    "id": "sahte_yatirim.baglam.5",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} kısa süreliğine yeni üye kabul ediyor ve ilk yatırımlara bonus veriyor."
+   },
+   {
+    "id": "sahte_yatirim.baglam.6",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 1,
+    "metin": "Kaybetme ihtimali SIFIR, garantili kazanç sistemi!"
+   }
+  ],
+  "istek": [
+   {
+    "id": "sahte_yatirim.istek.1",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link",
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Başlamak için {tutar} TL ile hesabınızı aktifleştirmeniz yeterlidir: {link}"
+   },
+   {
+    "id": "sahte_yatirim.istek.2",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 1,
+    "metin": "Kayıt için bağlantıya girin: {link}"
+   },
+   {
+    "id": "sahte_yatirim.istek.3",
+    "ton": "r",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 3,
+    "metin": "Başlangıç bakiyesi olarak {tutar} TL yatırmanız yeterlidir."
+   },
+   {
+    "id": "sahte_yatirim.istek.4",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link",
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Sen de {tutar} TL ile başla, sadece şu linke gir: {link}"
+   },
+   {
+    "id": "sahte_yatirim.istek.5",
+    "ton": "s",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 3,
+    "metin": "Sen de küçük bir miktarla ({tutar} TL) deneyebilirsin, istersen çekersin."
+   },
+   {
+    "id": "sahte_yatirim.istek.6",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 1,
+    "metin": "Hemen şuraya tıkla ve kaydol: {link}"
+   }
+  ],
+  "baski": [
+   {
+    "id": "sahte_yatirim.baski.1",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Kontenjan dolmak üzere, SON {sure}!"
+   },
+   {
+    "id": "sahte_yatirim.baski.2",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Bu teklif bugün saat {saat} itibarıyla sona erecektir."
+   },
+   {
+    "id": "sahte_yatirim.baski.3",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Kontenjan sınırlı olduğu için bugün başvurmanız önerilir."
+   },
+   {
+    "id": "sahte_yatirim.baski.4",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Hemen yap yoksa fırsat kaçıyor!!!"
+   },
+   {
+    "id": "sahte_yatirim.baski.5",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Fırsat bugün bitiyor, sonra çok geç olur."
+   },
+   {
+    "id": "sahte_yatirim.baski.6",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Yer az kaldı, düşünürken kapanabilir."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "sahte_yatirim.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Şirketimiz lisanslıdır ve resmî bir işlemdir."
+   },
+   {
+    "id": "sahte_yatirim.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 3,
+    "metin": "Müşterilerimizin büyük çoğunluğu kazançla ayrılmıştır."
+   },
+   {
+    "id": "sahte_yatirim.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 1,
+    "metin": "Binlerce kişi kazandı, sen de kazan!"
+   },
+   {
+    "id": "sahte_yatirim.guven_cumlesi.4",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 3,
+    "metin": "Ben de aynı şekilde başladım, ilk ayda ödemem çıktı."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "sahte_yatirim.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Başvurunuzu bekliyoruz."
+   },
+   {
+    "id": "sahte_yatirim.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İyi günler dileriz."
+   },
+   {
+    "id": "sahte_yatirim.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Görüşürüz!"
+   },
+   {
+    "id": "sahte_yatirim.kapanis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Haber bekliyorum."
+   }
+  ],
+  "israr": [
+   {
+    "id": "sahte_yatirim.israr.1",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Vakit daralıyor, işlem hemen yapılmalı!"
+   },
+   {
+    "id": "sahte_yatirim.israr.2",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "Beklemek kazancı azaltır, ilk yatıranlar en çok kazanıyor."
+   },
+   {
+    "id": "sahte_yatirim.israr.3",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Kontenjan şu an dolmak üzere, geç kalan pişman oluyor."
+   },
+   {
+    "id": "sahte_yatirim.israr.4",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 3,
+    "metin": "Kazanç ilk gün görünmeye başlıyor, kaybetmek mümkün değil."
+   }
+  ],
+  "kacamak": [
+   {
+    "id": "sahte_yatirim.kacamak.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Her şey yasal, sorgulamaya gerek yok. Güven bende!"
+   },
+   {
+    "id": "sahte_yatirim.kacamak.2",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "Binlerce kişi bu sistemden kazandı, sorun çıkmadı."
+   },
+   {
+    "id": "sahte_yatirim.kacamak.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Belgeler ve lisans bilgisi yatırımdan sonra gönderilecek."
+   },
+   {
+    "id": "sahte_yatirim.kacamak.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kazançlar ilk hafta sonunda çekilebiliyor, ayrıntıları yatırım sonrası konuşuruz."
+   }
+  ]
+ },
+ "sahte_burs_is": {
+  "tanitim": [
+   {
+    "id": "sahte_burs_is.tanitim.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Ben {isim}, {marka} insan kaynakları biriminden yazıyorum."
+   },
+   {
+    "id": "sahte_burs_is.tanitim.2",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{marka} başkanının özel asistanı {isim}."
+   },
+   {
+    "id": "sahte_burs_is.tanitim.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Adım {isim}, {marka} burs programı koordinatörüyüm."
+   },
+   {
+    "id": "sahte_burs_is.tanitim.4",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "{isim} ben, {marka} gençlik destek ekibinden."
+   },
+   {
+    "id": "sahte_burs_is.tanitim.5",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ben {isim}; {marka} üzerinden öğrencilere uzaktan iş ayarlıyorum."
+   },
+   {
+    "id": "sahte_burs_is.tanitim.6",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{marka} yetkilisi {isim} burada!"
+   }
+  ],
+  "baglam": [
+   {
+    "id": "sahte_burs_is.baglam.1",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 1,
+    "metin": "Evden günde 1 saat çalışılarak haftada {tutar} TL kazanılan bir iş ilanı açıldı."
+   },
+   {
+    "id": "sahte_burs_is.baglam.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} lise ve üniversite öğrencilerine özel burs başvurularını başlattı."
+   },
+   {
+    "id": "sahte_burs_is.baglam.3",
+    "ton": "n",
+    "isaret": [
+     "hesap_kullandirma"
+    ],
+    "zorluk": 2,
+    "metin": "Kendi banka hesabını kullanıp gelen paraları ileten öğrenciler komisyon kazanıyor."
+   },
+   {
+    "id": "sahte_burs_is.baglam.4",
+    "ton": "n",
+    "isaret": [
+     "hesap_kullandirma"
+    ],
+    "zorluk": 3,
+    "metin": "Ödeme alıp ileten \"hesap yöneticisi\" arayışı var; öğrenciler için ek gelir fırsatı."
+   },
+   {
+    "id": "sahte_burs_is.baglam.5",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "Burs başvurusunda ön değerlendirmeyi geçen öğrencilere {tutar} TL ek destek veriliyor."
+   },
+   {
+    "id": "sahte_burs_is.baglam.6",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Yarı zamanlı veri girişi ilanına başvurular bu hafta alınıyor."
+   }
+  ],
+  "istek": [
+   {
+    "id": "sahte_burs_is.istek.1",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link",
+     "kisisel_bilgi"
+    ],
+    "zorluk": 1,
+    "metin": "Başvuru için ad, soyad ve banka hesap bilgilerinizi şu linke giriniz: {link}"
+   },
+   {
+    "id": "sahte_burs_is.istek.2",
+    "ton": "r",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Başvurunuzun işleme alınması için {tutar} TL kayıt ücreti yatırmanız gerekir."
+   },
+   {
+    "id": "sahte_burs_is.istek.3",
+    "ton": "r",
+    "isaret": [
+     "hesap_kullandirma"
+    ],
+    "zorluk": 3,
+    "metin": "Size gelecek ödemeleri hesabınız üzerinden bizim belirteceğimiz kişiye iletmeniz yeterlidir."
+   },
+   {
+    "id": "sahte_burs_is.istek.4",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 1,
+    "metin": "Hemen şu linkten başvur: {link}"
+   },
+   {
+    "id": "sahte_burs_is.istek.5",
+    "ton": "s",
+    "isaret": [
+     "kisisel_bilgi",
+     "hesap_kullandirma"
+    ],
+    "zorluk": 2,
+    "metin": "Sana para yatıracağız, sen de kart ve hesap bilgilerini bana yaz yeter."
+   },
+   {
+    "id": "sahte_burs_is.istek.6",
+    "ton": "s",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 3,
+    "metin": "Başvurun için küçük bir evrak ücreti ({tutar} TL) yatırman yeterli."
+   }
+  ],
+  "baski": [
+   {
+    "id": "sahte_burs_is.baski.1",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Başvurular SADECE BUGÜN alınıyor, kaçırmayın!"
+   },
+   {
+    "id": "sahte_burs_is.baski.2",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Kontenjan sınırlıdır ve {sure} içinde doldurulacaktır."
+   },
+   {
+    "id": "sahte_burs_is.baski.3",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Başvurular bugün saat {saat} itibarıyla kapanacaktır."
+   },
+   {
+    "id": "sahte_burs_is.baski.4",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Hemen cevap yaz, yoksa yerin başkasına gidiyor!!"
+   },
+   {
+    "id": "sahte_burs_is.baski.5",
+    "ton": "s",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Bunu arkadaşlarına söyleme, yer kalmaz."
+   },
+   {
+    "id": "sahte_burs_is.baski.6",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Yer az kaldı, bugün dönersen sıraya alırım."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "sahte_burs_is.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Resmî ve %100 güvenli bir programdır."
+   },
+   {
+    "id": "sahte_burs_is.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Başvurular kurumsal e-posta ile de teyit edilecektir."
+   },
+   {
+    "id": "sahte_burs_is.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "Arkadaşların da bu işten harçlığını çıkarıyor."
+   },
+   {
+    "id": "sahte_burs_is.guven_cumlesi.4",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "Okulundan birçok öğrenci zaten katıldı."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "sahte_burs_is.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Başvurunuzu bekliyoruz."
+   },
+   {
+    "id": "sahte_burs_is.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İyi çalışmalar dileriz."
+   },
+   {
+    "id": "sahte_burs_is.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Cevabını bekliyorum, görüşürüz!"
+   },
+   {
+    "id": "sahte_burs_is.kapanis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Haber ver bana."
+   }
+  ],
+  "israr": [
+   {
+    "id": "sahte_burs_is.israr.1",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Süre doluyor, başvuru hemen tamamlanmalı!"
+   },
+   {
+    "id": "sahte_burs_is.israr.2",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Birçok kişi sırada bekliyor, bu yer kimseye saklanamaz."
+   },
+   {
+    "id": "sahte_burs_is.israr.3",
+    "ton": "n",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Bu iş kimseyle konuşulmadan halledilirse en kolayı olur."
+   },
+   {
+    "id": "sahte_burs_is.israr.4",
+    "ton": "n",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 3,
+    "metin": "Başvuru bir dakikada biter, kazanç hemen başlar."
+   }
+  ],
+  "kacamak": [
+   {
+    "id": "sahte_burs_is.kacamak.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Her şey yasal, bunu sorgulamaya gerek yok. Güven bende!"
+   },
+   {
+    "id": "sahte_burs_is.kacamak.2",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Sorular sonra, önce başvuru yapılmalı. Vakit kaybedilmesin."
+   },
+   {
+    "id": "sahte_burs_is.kacamak.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Başka insanlar da güvendi, sorun çıkmadı."
+   },
+   {
+    "id": "sahte_burs_is.kacamak.4",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "Belge ve sözleşme başvuru sonrasında gönderilecek."
+   }
+  ]
+ },
+ "ikinci_el": {
+  "tanitim": [
+   {
+    "id": "ikinci_el.tanitim.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Ben {isim}, ilandaki {urun} benim."
+   },
+   {
+    "id": "ikinci_el.tanitim.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{isim} ben, {urun} ilanını ben verdim."
+   },
+   {
+    "id": "ikinci_el.tanitim.3",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Ben {isim}, {sehir} tarafından yazıyorum."
+   },
+   {
+    "id": "ikinci_el.tanitim.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{isim}, ilan sahibi. {urun} hâlâ satılık."
+   },
+   {
+    "id": "ikinci_el.tanitim.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Ben {isim}, ürünü tez elden çıkarmam gerek."
+   },
+   {
+    "id": "ikinci_el.tanitim.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Selam, ben {isim}; {urun} için yazmıştın galiba."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "ikinci_el.baglam.1",
+    "ton": "s",
+    "isaret": [
+     "fazla_ucuz"
+    ],
+    "zorluk": 1,
+    "metin": "{urun} sadece {tutar} TL, piyasa fiyatının çok altında, sıfır gibi!"
+   },
+   {
+    "id": "ikinci_el.baglam.2",
+    "ton": "s",
+    "isaret": [
+     "fazla_ucuz"
+    ],
+    "zorluk": 2,
+    "metin": "Yurt dışına taşındığım için {urun} acil elden çıkıyor, fiyat normalin yarısı."
+   },
+   {
+    "id": "ikinci_el.baglam.3",
+    "ton": "s",
+    "isaret": [
+     "fazla_ucuz"
+    ],
+    "zorluk": 2,
+    "metin": "{urun} kutusunda, hiç kullanılmadı; fiyatı {tutar} TL."
+   },
+   {
+    "id": "ikinci_el.baglam.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{urun} için ilgilenen birkaç kişi var, fiyat {tutar} TL."
+   },
+   {
+    "id": "ikinci_el.baglam.5",
+    "ton": "s",
+    "isaret": [
+     "fazla_ucuz"
+    ],
+    "zorluk": 3,
+    "metin": "{urun} temiz ve bakımlı, fiyatı {tutar} TL."
+   },
+   {
+    "id": "ikinci_el.baglam.6",
+    "ton": "s",
+    "isaret": [
+     "fazla_ucuz"
+    ],
+    "zorluk": 1,
+    "metin": "ACİL satılık {urun}, sadece {tutar} TL!!!"
+   }
+  ],
+  "istek": [
+   {
+    "id": "ikinci_el.istek.1",
+    "ton": "s",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 1,
+    "metin": "Önce {kapora} TL kapora at, ben de kargoya vereyim. Hesap: {hesap}"
+   },
+   {
+    "id": "ikinci_el.istek.2",
+    "ton": "s",
+    "isaret": [
+     "onden_odeme",
+     "resmi_yol_disi"
+    ],
+    "zorluk": 2,
+    "metin": "Uygulamanın dışında doğrudan şu hesaba {kapora} TL kapora yatırırsan ürünü ayırırım: {hesap}"
+   },
+   {
+    "id": "ikinci_el.istek.3",
+    "ton": "s",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 3,
+    "metin": "Ürünü ayırmam için küçük bir kapora ({kapora} TL) göndermen yeterli."
+   },
+   {
+    "id": "ikinci_el.istek.4",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link",
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Güvenli ödeme sayfası şu: {link} — kaporayı oradan yatır."
+   },
+   {
+    "id": "ikinci_el.istek.5",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link",
+     "onden_odeme"
+    ],
+    "zorluk": 1,
+    "metin": "Ödeme linki: {link} Hemen kapora yatır, ürün senin."
+   },
+   {
+    "id": "ikinci_el.istek.6",
+    "ton": "s",
+    "isaret": [
+     "resmi_yol_disi"
+    ],
+    "zorluk": 3,
+    "metin": "Kargo ücreti olarak {kapora} TL gönderirsen ürünü yarın kargolarım."
+   }
+  ],
+  "baski": [
+   {
+    "id": "ikinci_el.baski.1",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "BAŞKA BİRİ DE ALACAK, SON {sure}!!!"
+   },
+   {
+    "id": "ikinci_el.baski.2",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Bugün ilgilenen çok, ilk ödeme yapan alır."
+   },
+   {
+    "id": "ikinci_el.baski.3",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Yarın yurt dışına çıkıyorum, bugün bitirmem lazım."
+   },
+   {
+    "id": "ikinci_el.baski.4",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Pazartesiye kadar tutarım, sonra başkasına vereceğim."
+   },
+   {
+    "id": "ikinci_el.baski.5",
+    "ton": "s",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 3,
+    "metin": "Uygulamadan konuşmayalım, komisyon kesiyorlar; doğrudan halledelim."
+   },
+   {
+    "id": "ikinci_el.baski.6",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Hemen yaz yoksa ilan kapanıyor!"
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "ikinci_el.guven_cumlesi.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Güven bende, yüzlerce ürün sattım!"
+   },
+   {
+    "id": "ikinci_el.guven_cumlesi.2",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Profilimde yorumlar var, bakabilirsin."
+   },
+   {
+    "id": "ikinci_el.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kimlik fotoğrafımı da gönderebilirim."
+   },
+   {
+    "id": "ikinci_el.guven_cumlesi.4",
+    "ton": "s",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Kapora iadelidir, ürün gelince sorun olmaz."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "ikinci_el.kapanis.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Cevap bekliyorum, çabuk ol!"
+   },
+   {
+    "id": "ikinci_el.kapanis.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Dekont gelince hemen haber ver."
+   },
+   {
+    "id": "ikinci_el.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Dekontu atınca ürünü kargolarım."
+   },
+   {
+    "id": "ikinci_el.kapanis.4",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Süre dolmadan yaz."
+   }
+  ],
+  "israr": [
+   {
+    "id": "ikinci_el.israr.1",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Başkası alacak, hâlâ ödeme yapılmadı!"
+   },
+   {
+    "id": "ikinci_el.israr.2",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Dekont gelmezse ürün başkasına verilecek."
+   },
+   {
+    "id": "ikinci_el.israr.3",
+    "ton": "n",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Kapora gelmeden ürün ayrılamaz."
+   },
+   {
+    "id": "ikinci_el.israr.4",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Şu an ödeme yapılırsa fiyat korunur, yarın artar."
+   }
+  ],
+  "kacamak": [
+   {
+    "id": "ikinci_el.kacamak.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Güven bende, yüzlerce kişiyle alışveriş yaptım, sorun yok!"
+   },
+   {
+    "id": "ikinci_el.kacamak.2",
+    "ton": "n",
+    "isaret": [
+     "resmi_yol_disi"
+    ],
+    "zorluk": 2,
+    "metin": "Uygulamadan ödeme komisyon yüzünden olmaz, doğrudan olmalı."
+   },
+   {
+    "id": "ikinci_el.kacamak.3",
+    "ton": "n",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Elden vermeye gelemem, sadece kargoyla."
+   },
+   {
+    "id": "ikinci_el.kacamak.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Faturayı sonra gönderirim, önce ödeme."
+   }
+  ]
+ },
+ "sahte_kargo": {
+  "tanitim": [
+   {
+    "id": "sahte_kargo.tanitim.1",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{marka} dağıtım birimi."
+   },
+   {
+    "id": "sahte_kargo.tanitim.2",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "{marka} teslimat koordinasyonundan {isim} yazıyor."
+   },
+   {
+    "id": "sahte_kargo.tanitim.3",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "{marka} müşteri hizmetleri, görevli: {isim}."
+   },
+   {
+    "id": "sahte_kargo.tanitim.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} şube sorumlusu {isim} olarak yazıyorum."
+   },
+   {
+    "id": "sahte_kargo.tanitim.5",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{marka} OTOMATİK BİLGİLENDİRME."
+   },
+   {
+    "id": "sahte_kargo.tanitim.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ben {isim}, {marka} {sehir} aktarma merkezinden."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "sahte_kargo.baglam.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Adınıza gelen kargo adres hatası nedeniyle teslim edilemedi."
+   },
+   {
+    "id": "sahte_kargo.baglam.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Gönderiniz {sehir} aktarma merkezinde bekliyor, adres bilgisi eksik görünüyor."
+   },
+   {
+    "id": "sahte_kargo.baglam.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Paketiniz için {tutar} TL gümrük/teslimat farkı çıkmıştır."
+   },
+   {
+    "id": "sahte_kargo.baglam.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kargonuz dağıtıma çıkmıştır ancak teslimat adresi doğrulanamadı."
+   },
+   {
+    "id": "sahte_kargo.baglam.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Takip numaranızla eşleşen bir gönderiniz bekliyor; teslimat bilgisi güncellenmeli."
+   },
+   {
+    "id": "sahte_kargo.baglam.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Kargonuz DEPODA BEKLİYOR, adres hatalı!"
+   }
+  ],
+  "istek": [
+   {
+    "id": "sahte_kargo.istek.1",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 1,
+    "metin": "Adresinizi güncellemek için tıklayın: {link}"
+   },
+   {
+    "id": "sahte_kargo.istek.2",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link",
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "{tutar} TL ödemeyi şu bağlantıdan tamamlayın: {link}"
+   },
+   {
+    "id": "sahte_kargo.istek.3",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link",
+     "kisisel_bilgi"
+    ],
+    "zorluk": 2,
+    "metin": "Kart bilgilerinizle ödemeyi şuradan yapın: {link}"
+   },
+   {
+    "id": "sahte_kargo.istek.4",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 3,
+    "metin": "Teslimat bilgilerini şu sayfadan teyit edebilirsiniz: {link}"
+   },
+   {
+    "id": "sahte_kargo.istek.5",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 3,
+    "metin": "Gönderinizi takip etmek için: {link}"
+   },
+   {
+    "id": "sahte_kargo.istek.6",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 1,
+    "metin": "TIKLAYIN: {link}"
+   }
+  ],
+  "baski": [
+   {
+    "id": "sahte_kargo.baski.1",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "{sure} içinde işlem yapılmazsa paket İADE EDİLECEK!"
+   },
+   {
+    "id": "sahte_kargo.baski.2",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "İşlem yapılmazsa gönderiniz yarın iade edilecektir."
+   },
+   {
+    "id": "sahte_kargo.baski.3",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Bugün saat {saat} itibarıyla gönderiniz geri gönderilecektir."
+   },
+   {
+    "id": "sahte_kargo.baski.4",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Teslimat süresi bugün sona ermektedir."
+   },
+   {
+    "id": "sahte_kargo.baski.5",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Bekleme süresi dolmadan işlem yapılması gerekmektedir."
+   },
+   {
+    "id": "sahte_kargo.baski.6",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "SON GÜN BUGÜN, KARGO İMHA EDİLİR!"
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "sahte_kargo.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Bu mesaj resmî bir bilgilendirmedir."
+   },
+   {
+    "id": "sahte_kargo.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bağlantı yalnızca size özeldir."
+   },
+   {
+    "id": "sahte_kargo.guven_cumlesi.3",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "{marka} güvencesiyle gönderilmiştir."
+   },
+   {
+    "id": "sahte_kargo.guven_cumlesi.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Takip kodunuz: {kod}."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "sahte_kargo.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İyi günler dileriz."
+   },
+   {
+    "id": "sahte_kargo.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bizi tercih ettiğiniz için teşekkür ederiz."
+   },
+   {
+    "id": "sahte_kargo.kapanis.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bu mesaja cevap vermeyiniz."
+   },
+   {
+    "id": "sahte_kargo.kapanis.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Saygılarımızla."
+   }
+  ],
+  "israr": [
+   {
+    "id": "sahte_kargo.israr.1",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Hâlâ işlem yapılmadı! Kargo iade sürecine alındı."
+   },
+   {
+    "id": "sahte_kargo.israr.2",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Gönderi bekleme süresi doluyor, işlem hemen tamamlanmalı."
+   },
+   {
+    "id": "sahte_kargo.israr.3",
+    "ton": "n",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 2,
+    "metin": "Yalnızca bağlantı üzerinden işlem yapılabilmektedir."
+   },
+   {
+    "id": "sahte_kargo.israr.4",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Son bir hatırlatma: adres bilgisi bugün güncellenmeli."
+   }
+  ],
+  "kacamak": [
+   {
+    "id": "sahte_kargo.kacamak.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Sistem otomatik çalışmaktadır, başka bir yol yoktur."
+   },
+   {
+    "id": "sahte_kargo.kacamak.2",
+    "ton": "n",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 2,
+    "metin": "Takip numarası bağlantıda yazmaktadır, oradan bakılmalıdır."
+   },
+   {
+    "id": "sahte_kargo.kacamak.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Müşteri hattı yoğundur, bağlantıdan işlem daha hızlıdır."
+   },
+   {
+    "id": "sahte_kargo.kacamak.4",
+    "ton": "n",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 3,
+    "metin": "Güvenlik nedeniyle bilgiler yalnızca bu bağlantıda gösterilir."
+   }
+  ]
+ },
+ "sahte_elmas": {
+  "tanitim": [
+   {
+    "id": "sahte_elmas.tanitim.1",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{oyun} yönetimi sana özel hediye gönderdi!"
+   },
+   {
+    "id": "sahte_elmas.tanitim.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{oyun} etkinlik ekibinden {isim} ben."
+   },
+   {
+    "id": "sahte_elmas.tanitim.3",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Ben {isim}, {oyun} yetkilisiyim."
+   },
+   {
+    "id": "sahte_elmas.tanitim.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{oyun} topluluk yöneticisi {isim} yazıyor."
+   },
+   {
+    "id": "sahte_elmas.tanitim.5",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{oyun} RESMİ HEDİYE BOTU"
+   },
+   {
+    "id": "sahte_elmas.tanitim.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{oyun} destek ekibinden {isim}."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "sahte_elmas.baglam.1",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 1,
+    "metin": "{sayi} ELMAS ve efsane kostüm ÜCRETSİZ dağıtılıyor!!!"
+   },
+   {
+    "id": "sahte_elmas.baglam.2",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "Özel etkinlik için seçilen hesaplara {sayi} elmas hediye ediliyor."
+   },
+   {
+    "id": "sahte_elmas.baglam.3",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "Haftanın şanslı oyuncusu seçildin; {sayi} elmas hesabına yüklenecek."
+   },
+   {
+    "id": "sahte_elmas.baglam.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Sunucu bakımı için hesaplar doğrulanıyor, doğrulayanlara {sayi} elmas bonus var."
+   },
+   {
+    "id": "sahte_elmas.baglam.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Hesabında olağandışı bir giriş görüldü, güvenlik için doğrulama yapman gerekiyor."
+   },
+   {
+    "id": "sahte_elmas.baglam.6",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 1,
+    "metin": "Bedava elmas yağmuru başladı!!!"
+   }
+  ],
+  "istek": [
+   {
+    "id": "sahte_elmas.istek.1",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link",
+     "kisisel_bilgi"
+    ],
+    "zorluk": 1,
+    "metin": "Kullanıcı adın ve şifrenle giriş yap: {link}"
+   },
+   {
+    "id": "sahte_elmas.istek.2",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link",
+     "kisisel_bilgi"
+    ],
+    "zorluk": 2,
+    "metin": "Elmasları almak için hesabına şu sayfadan giriş yap: {link}"
+   },
+   {
+    "id": "sahte_elmas.istek.3",
+    "ton": "s",
+    "isaret": [
+     "kisisel_bilgi"
+    ],
+    "zorluk": 2,
+    "metin": "Hesabını doğrulamak için şifreni ve gelen kodu buraya yaz."
+   },
+   {
+    "id": "sahte_elmas.istek.4",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 3,
+    "metin": "Etkinlik sayfasından hediyeni al: {link}"
+   },
+   {
+    "id": "sahte_elmas.istek.5",
+    "ton": "s",
+    "isaret": [
+     "kisisel_bilgi"
+    ],
+    "zorluk": 3,
+    "metin": "Doğrulama için hesabına bağlı e-postanın şifresini yazman yeterli."
+   },
+   {
+    "id": "sahte_elmas.istek.6",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link",
+     "kisisel_bilgi"
+    ],
+    "zorluk": 1,
+    "metin": "HEMEN GİRİŞ YAP: {link}"
+   }
+  ],
+  "baski": [
+   {
+    "id": "sahte_elmas.baski.1",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "SADECE İLK 100 KİŞİ, HEMEN GİR!!!"
+   },
+   {
+    "id": "sahte_elmas.baski.2",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Etkinlik {sure} sonra bitiyor, kaçırma."
+   },
+   {
+    "id": "sahte_elmas.baski.3",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Hesabın {sure} içinde doğrulanmazsa silinebilir."
+   },
+   {
+    "id": "sahte_elmas.baski.4",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Doğrulama bu gece sona eriyor."
+   },
+   {
+    "id": "sahte_elmas.baski.5",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Etkinlik kontenjanı dolmadan tamamla."
+   },
+   {
+    "id": "sahte_elmas.baski.6",
+    "ton": "s",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Bunu başkalarına gösterme, yoksa hediye iptal olur."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "sahte_elmas.guven_cumlesi.1",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "%100 resmî, binlerce oyuncu aldı!"
+   },
+   {
+    "id": "sahte_elmas.guven_cumlesi.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bu sayfa oyunun resmî etkinlik sayfasıdır."
+   },
+   {
+    "id": "sahte_elmas.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "Oyun geliştiricisi tarafından onaylı bir etkinliktir."
+   },
+   {
+    "id": "sahte_elmas.guven_cumlesi.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Şifren yalnızca doğrulama için kullanılır."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "sahte_elmas.kapanis.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İyi eğlenceler!"
+   },
+   {
+    "id": "sahte_elmas.kapanis.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Güvenle oyna, görüşürüz!"
+   },
+   {
+    "id": "sahte_elmas.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Elmasların seni bekliyor!"
+   },
+   {
+    "id": "sahte_elmas.kapanis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Keyifli oyunlar."
+   }
+  ],
+  "israr": [
+   {
+    "id": "sahte_elmas.israr.1",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Neden hâlâ giriş yapılmadı? Elmaslar silinmek üzere!"
+   },
+   {
+    "id": "sahte_elmas.israr.2",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Süre azalıyor, hediye başkasına aktarılabilir."
+   },
+   {
+    "id": "sahte_elmas.israr.3",
+    "ton": "n",
+    "isaret": [
+     "kisisel_bilgi"
+    ],
+    "zorluk": 2,
+    "metin": "Giriş yapılmadan hediye hesaba yüklenmez."
+   },
+   {
+    "id": "sahte_elmas.israr.4",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Bu etkinlik tekrar açılmayacak."
+   }
+  ],
+  "kacamak": [
+   {
+    "id": "sahte_elmas.kacamak.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Bu sayfa resmî sayfadır, şüphelenmeye gerek yok!"
+   },
+   {
+    "id": "sahte_elmas.kacamak.2",
+    "ton": "n",
+    "isaret": [
+     "kisisel_bilgi"
+    ],
+    "zorluk": 2,
+    "metin": "Şifre yalnızca otomatik doğrulama içindir, kimse görmez."
+   },
+   {
+    "id": "sahte_elmas.kacamak.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Başka oyuncular da aynı şekilde giriş yaptı."
+   },
+   {
+    "id": "sahte_elmas.kacamak.4",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "Etkinlik ayrıntıları giriş yapıldıktan sonra gösterilir."
+   }
+  ]
+ },
+ "odul_cekilis": {
+  "tanitim": [
+   {
+    "id": "odul_cekilis.tanitim.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{marka} çekiliş ekibi."
+   },
+   {
+    "id": "odul_cekilis.tanitim.2",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Ben {isim}, {marka} ödül koordinatörüyüm."
+   },
+   {
+    "id": "odul_cekilis.tanitim.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} promosyon biriminden {isim} yazıyor."
+   },
+   {
+    "id": "odul_cekilis.tanitim.4",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "{isim}, {marka} etkinlik sorumlusu."
+   },
+   {
+    "id": "odul_cekilis.tanitim.5",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{marka} MEGA ÇEKİLİŞ MERKEZİ!"
+   },
+   {
+    "id": "odul_cekilis.tanitim.6",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} yıl sonu etkinlik ekibinden {isim}."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "odul_cekilis.baglam.1",
+    "ton": "r",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 1,
+    "metin": "TEBRİKLER! {urun} çekilişini KAZANDINIZ!!!"
+   },
+   {
+    "id": "odul_cekilis.baglam.2",
+    "ton": "r",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "Yıl sonu çekilişinde numaranız eşleşti ve {urun} kazandınız."
+   },
+   {
+    "id": "odul_cekilis.baglam.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Katıldığınız anket çekilişinde {urun} hediyesi için seçildiniz."
+   },
+   {
+    "id": "odul_cekilis.baglam.4",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 1,
+    "metin": "ŞANSLISIN! {urun} ödülünü kazandın!!!"
+   },
+   {
+    "id": "odul_cekilis.baglam.5",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 2,
+    "metin": "Çekilişte adın çıktı, {urun} senin oldu."
+   },
+   {
+    "id": "odul_cekilis.baglam.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Çekilişe katıldığın için {urun} hediyesi kazandın, tebrikler."
+   }
+  ],
+  "istek": [
+   {
+    "id": "odul_cekilis.istek.1",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 1,
+    "metin": "Ödülünüzü almak için tıklayın: {link}"
+   },
+   {
+    "id": "odul_cekilis.istek.2",
+    "ton": "r",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Ödülün gönderilmesi için {tutar} TL kargo ve vergi ücreti yatırmanız gerekmektedir."
+   },
+   {
+    "id": "odul_cekilis.istek.3",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link",
+     "kisisel_bilgi"
+    ],
+    "zorluk": 3,
+    "metin": "Ödül teslimi için kimlik ve banka bilgilerinizi şuraya girmeniz yeterlidir: {link}"
+   },
+   {
+    "id": "odul_cekilis.istek.4",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 1,
+    "metin": "Ödülünü almak için hemen tıkla: {link}"
+   },
+   {
+    "id": "odul_cekilis.istek.5",
+    "ton": "s",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Ödülün kargoya verilsin diye {tutar} TL kargo ücreti yatırman gerek."
+   },
+   {
+    "id": "odul_cekilis.istek.6",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link",
+     "kisisel_bilgi"
+    ],
+    "zorluk": 3,
+    "metin": "Teslimat için bilgilerini şu forma yaz: {link}"
+   }
+  ],
+  "baski": [
+   {
+    "id": "odul_cekilis.baski.1",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "ÖDÜLÜNÜZ {sure} İÇİNDE ALINMAZSA İPTAL OLACAKTIR!"
+   },
+   {
+    "id": "odul_cekilis.baski.2",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Ödül bugün saat {saat} itibarıyla başka kazanana devredilecektir."
+   },
+   {
+    "id": "odul_cekilis.baski.3",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Ödül hakkınız 24 saatle sınırlıdır."
+   },
+   {
+    "id": "odul_cekilis.baski.4",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Hemen al yoksa ödül başkasına gidiyor!!"
+   },
+   {
+    "id": "odul_cekilis.baski.5",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Ödül hakkın {sure} sonra düşüyor."
+   },
+   {
+    "id": "odul_cekilis.baski.6",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Ödülü bugün almazsan yedek kazanan açıklanacak."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "odul_cekilis.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Çekiliş resmî izinlidir."
+   },
+   {
+    "id": "odul_cekilis.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 3,
+    "metin": "Daha önceki kazananlar ödüllerini sorunsuz almıştır."
+   },
+   {
+    "id": "odul_cekilis.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [
+     "kolay_para"
+    ],
+    "zorluk": 1,
+    "metin": "Binlerce kişi kazandı, sen de kazandın!"
+   },
+   {
+    "id": "odul_cekilis.guven_cumlesi.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Önceki kazananlar ödüllerini aldı, hesaplarından görebilirsin."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "odul_cekilis.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Tebrik eder, iyi günler dileriz."
+   },
+   {
+    "id": "odul_cekilis.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} ailesi olarak başarılar dileriz."
+   },
+   {
+    "id": "odul_cekilis.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Tebrikler, çok sevineceksin!"
+   },
+   {
+    "id": "odul_cekilis.kapanis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Harika bir gün olsun!"
+   }
+  ],
+  "israr": [
+   {
+    "id": "odul_cekilis.israr.1",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Ödül hâlâ alınmadı! Süre bitmek üzere."
+   },
+   {
+    "id": "odul_cekilis.israr.2",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Yedek kazanan beklemede, ödül hemen alınmalı."
+   },
+   {
+    "id": "odul_cekilis.israr.3",
+    "ton": "n",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Kargo ücreti ödenmeden ödül gönderilemez."
+   },
+   {
+    "id": "odul_cekilis.israr.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ödül kodu yalnızca bir kez kullanılabilir: {kod}"
+   }
+  ],
+  "kacamak": [
+   {
+    "id": "odul_cekilis.kacamak.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Çekiliş tamamen gerçektir, güven bizde!"
+   },
+   {
+    "id": "odul_cekilis.kacamak.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Katılım listesi gizlilik gereği paylaşılamaz."
+   },
+   {
+    "id": "odul_cekilis.kacamak.3",
+    "ton": "n",
+    "isaret": [
+     "onden_odeme"
+    ],
+    "zorluk": 2,
+    "metin": "Ücret yalnızca kargo ve vergi masrafıdır, ödül tamamen ücretsizdir."
+   },
+   {
+    "id": "odul_cekilis.kacamak.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ayrıntılar ödeme sonrası e-postayla iletilecektir."
+   }
+  ]
+ },
+ "sahte_arkadas": {
+  "acilis": [
+   {
+    "id": "sahte_arkadas.acilis.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Selam, nasılsın?"
+   },
+   {
+    "id": "sahte_arkadas.acilis.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Naber, müsait misin?"
+   },
+   {
+    "id": "sahte_arkadas.acilis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Hey, bir şey soracağım."
+   },
+   {
+    "id": "sahte_arkadas.acilis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Selam, numaram değişti."
+   },
+   {
+    "id": "sahte_arkadas.acilis.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Merhaba, acil bir şey var."
+   },
+   {
+    "id": "sahte_arkadas.acilis.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Aaa selam!"
+   }
+  ],
+  "tanitim": [
+   {
+    "id": "sahte_arkadas.tanitim.1",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Ben {arkadas}, yeni numaram bu."
+   },
+   {
+    "id": "sahte_arkadas.tanitim.2",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "{arkadas} ben, telefonum bozuldu, yeni numaradan yazıyorum."
+   },
+   {
+    "id": "sahte_arkadas.tanitim.3",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Beni tanıdın mı? {arkadas} ben."
+   },
+   {
+    "id": "sahte_arkadas.tanitim.4",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "Telefonumu kaybettim, bu numara geçici."
+   },
+   {
+    "id": "sahte_arkadas.tanitim.5",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "Eski hesabıma giremiyorum, bu yeni hesabım."
+   },
+   {
+    "id": "sahte_arkadas.tanitim.6",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "{arkadas} yazıyor, eski numaramı sil!"
+   }
+  ],
+  "baglam": [
+   {
+    "id": "sahte_arkadas.baglam.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Kartım blokeli, çok zor durumdayım."
+   },
+   {
+    "id": "sahte_arkadas.baglam.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Faturayı yatırmam lazım ama bankaya giremiyorum."
+   },
+   {
+    "id": "sahte_arkadas.baglam.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Yolda kaldım, taksi parası lazım."
+   },
+   {
+    "id": "sahte_arkadas.baglam.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bir ürün sipariş ettim, kapıda ödeme tutarı eksik kaldı."
+   },
+   {
+    "id": "sahte_arkadas.baglam.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bir arkadaşıma borcum vardı, bugün ödemem lazım."
+   },
+   {
+    "id": "sahte_arkadas.baglam.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Çok acil çok acil çok acil!!"
+   }
+  ],
+  "istek": [
+   {
+    "id": "sahte_arkadas.istek.1",
+    "ton": "s",
+    "isaret": [
+     "onden_odeme",
+     "resmi_yol_disi"
+    ],
+    "zorluk": 1,
+    "metin": "{tutar} TL gönderir misin? Hesap: {hesap}"
+   },
+   {
+    "id": "sahte_arkadas.istek.2",
+    "ton": "s",
+    "isaret": [
+     "resmi_yol_disi"
+    ],
+    "zorluk": 2,
+    "metin": "Bu hesaba {tutar} TL atabilir misin? {hesap}"
+   },
+   {
+    "id": "sahte_arkadas.istek.3",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 2,
+    "metin": "Şu linkten {tutar} TL gönderebilirsin: {link}"
+   },
+   {
+    "id": "sahte_arkadas.istek.4",
+    "ton": "s",
+    "isaret": [
+     "resmi_yol_disi"
+    ],
+    "zorluk": 3,
+    "metin": "{tutar} TL borç verebilir misin? Yarın geri veririm."
+   },
+   {
+    "id": "sahte_arkadas.istek.5",
+    "ton": "s",
+    "isaret": [
+     "kisisel_bilgi"
+    ],
+    "zorluk": 3,
+    "metin": "Sana bir kod gelecek, bana yazar mısın? Hesabımı geri almam lazım."
+   },
+   {
+    "id": "sahte_arkadas.istek.6",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 1,
+    "metin": "Şu linke gir ve hemen para gönder: {link}"
+   }
+  ],
+  "baski": [
+   {
+    "id": "sahte_arkadas.baski.1",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "HEMEN lazım, şimdi şimdi!!!"
+   },
+   {
+    "id": "sahte_arkadas.baski.2",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Bugün bitmesi lazım, çok sıkıştım."
+   },
+   {
+    "id": "sahte_arkadas.baski.3",
+    "ton": "s",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Kimseye söyleme, utanıyorum."
+   },
+   {
+    "id": "sahte_arkadas.baski.4",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Akşama kadar yatırabilirsen çok iyi olur."
+   },
+   {
+    "id": "sahte_arkadas.baski.5",
+    "ton": "s",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 3,
+    "metin": "Annemlere söyleme lütfen, sonra anlatırım."
+   },
+   {
+    "id": "sahte_arkadas.baski.6",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Neredesin, çabuk cevap yaz!!"
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "sahte_arkadas.guven_cumlesi.1",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Bana güvenirsin, bir kere bile bırakmadım seni."
+   },
+   {
+    "id": "sahte_arkadas.guven_cumlesi.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Sana yarın ilk iş geri öderim, söz."
+   },
+   {
+    "id": "sahte_arkadas.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Ben ben, merak etme!"
+   },
+   {
+    "id": "sahte_arkadas.guven_cumlesi.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Sadece sana güvenip yazıyorum."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "sahte_arkadas.kapanis.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Çabuk ol, bekliyorum!"
+   },
+   {
+    "id": "sahte_arkadas.kapanis.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Dekontu atınca haber ver."
+   },
+   {
+    "id": "sahte_arkadas.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Teşekkürler, hayat kurtarıcısın."
+   },
+   {
+    "id": "sahte_arkadas.kapanis.4",
+    "ton": "s",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Şu an arayamam, sadece yazışalım."
+   }
+  ],
+  "israr": [
+   {
+    "id": "sahte_arkadas.israr.1",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Neden cevap vermiyorsun? Çok acil!"
+   },
+   {
+    "id": "sahte_arkadas.israr.2",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Hâlâ gönderilmedi mi? Çok sıkışığım."
+   },
+   {
+    "id": "sahte_arkadas.israr.3",
+    "ton": "n",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Arama, sesim çıkmaz; yazıyla halledelim."
+   },
+   {
+    "id": "sahte_arkadas.israr.4",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Şimdi yatır, akşam hemen geri öderim."
+   }
+  ],
+  "kacamak": [
+   {
+    "id": "sahte_arkadas.kacamak.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Ben değilsem kim olacak? Saçmalama, acil!"
+   },
+   {
+    "id": "sahte_arkadas.kacamak.2",
+    "ton": "n",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Şu an arayamam, sesim yok. Sonra anlatırım."
+   },
+   {
+    "id": "sahte_arkadas.kacamak.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Eski hesaba girmem imkânsız, o yüzden bu numaradan yazıyorum."
+   },
+   {
+    "id": "sahte_arkadas.kacamak.4",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "Zaman yok, soru sormadan yardım edersen sonra her şeyi anlatırım."
+   }
+  ]
+ },
+ "sahte_polis": {
+  "tanitim": [
+   {
+    "id": "sahte_polis.tanitim.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Ben Komiser {isim}, {sehir} emniyet müdürlüğünden arıyorum."
+   },
+   {
+    "id": "sahte_polis.tanitim.2",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Adım {isim}, {sehir} cumhuriyet savcılığı bürosundan arıyorum."
+   },
+   {
+    "id": "sahte_polis.tanitim.3",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "{marka} güvenlik biriminden {isim} arıyorum."
+   },
+   {
+    "id": "sahte_polis.tanitim.4",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "{marka} dolandırıcılık önleme biriminden {isim} ben."
+   },
+   {
+    "id": "sahte_polis.tanitim.5",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Ben Başkomiser {isim}, çok önemli bir konu için arıyorum."
+   },
+   {
+    "id": "sahte_polis.tanitim.6",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "{isim}, siber suçlarla mücadele biriminden arıyorum."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "sahte_polis.baglam.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Kimliğinizle ilişkili ağır bir suç soruşturması var, hesabınız şüpheli görünüyor."
+   },
+   {
+    "id": "sahte_polis.baglam.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Hesabınızdan şüpheli işlem yapıldı ve paranız tehlikede."
+   },
+   {
+    "id": "sahte_polis.baglam.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Adınıza açılmış bir kredi başvurusu tespit ettik."
+   },
+   {
+    "id": "sahte_polis.baglam.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kartınızla yapılmak istenen bir işlem güvenlik sistemine takıldı."
+   },
+   {
+    "id": "sahte_polis.baglam.5",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Hesap hareketlerinizde olağan dışı bir durum gördük."
+   },
+   {
+    "id": "sahte_polis.baglam.6",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Hesabınız dolandırıcılar tarafından ele geçirildi!"
+   }
+  ],
+  "istek": [
+   {
+    "id": "sahte_polis.istek.1",
+    "ton": "r",
+    "isaret": [
+     "resmi_yol_disi"
+    ],
+    "zorluk": 2,
+    "metin": "Paranızı korumak için bizim belirteceğimiz güvenli hesaba {tutar} TL aktarmanız gerekiyor."
+   },
+   {
+    "id": "sahte_polis.istek.2",
+    "ton": "r",
+    "isaret": [
+     "kisisel_bilgi"
+    ],
+    "zorluk": 2,
+    "metin": "Doğrulama için size gelen kodu şimdi söylemenizi rica ediyorum."
+   },
+   {
+    "id": "sahte_polis.istek.3",
+    "ton": "r",
+    "isaret": [
+     "kisisel_bilgi"
+    ],
+    "zorluk": 3,
+    "metin": "Güvenliğiniz için kart bilgilerinizi ve mobil bankacılık şifrenizi teyit eder misiniz?"
+   },
+   {
+    "id": "sahte_polis.istek.4",
+    "ton": "a",
+    "isaret": [
+     "resmi_yol_disi"
+    ],
+    "zorluk": 1,
+    "metin": "Paranızı HEMEN şu hesaba aktarın, yoksa tutuklanırsınız!"
+   },
+   {
+    "id": "sahte_polis.istek.5",
+    "ton": "a",
+    "isaret": [
+     "kisisel_bilgi"
+    ],
+    "zorluk": 1,
+    "metin": "Size gelen kodu şimdi söyleyin!"
+   },
+   {
+    "id": "sahte_polis.istek.6",
+    "ton": "a",
+    "isaret": [
+     "resmi_yol_disi",
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Hemen bankaya gidip {tutar} TL çekin ve size söylediğimiz kişiye teslim edin."
+   }
+  ],
+  "baski": [
+   {
+    "id": "sahte_polis.baski.1",
+    "ton": "r",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Soruşturma gizlidir, lütfen kimseyle görüşmeyiniz."
+   },
+   {
+    "id": "sahte_polis.baski.2",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "İşlem bugün tamamlanmazsa hesabınız bloke edilecektir."
+   },
+   {
+    "id": "sahte_polis.baski.3",
+    "ton": "r",
+    "isaret": [
+     "gizlilik_baskisi",
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Bu görüşme kayıt altındadır, bu konuyu kimseye açıklamamanız gerekir."
+   },
+   {
+    "id": "sahte_polis.baski.4",
+    "ton": "a",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "HEMEN yapmazsanız hakkınızda dava açılacak!!"
+   },
+   {
+    "id": "sahte_polis.baski.5",
+    "ton": "a",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 1,
+    "metin": "Telefonu KAPATMAYIN, kimseye söylemeyin!"
+   },
+   {
+    "id": "sahte_polis.baski.6",
+    "ton": "a",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Şu an her şeyi bitirmezseniz çok geç olur."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "sahte_polis.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Sicil numaram: {kod}."
+   },
+   {
+    "id": "sahte_polis.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "Kimliğimi isterseniz mesajla gönderirim, ama zaman kaybetmeyelim."
+   },
+   {
+    "id": "sahte_polis.guven_cumlesi.3",
+    "ton": "a",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Ben devletin adamıyım, bana güvenmek zorundasınız!"
+   },
+   {
+    "id": "sahte_polis.guven_cumlesi.4",
+    "ton": "a",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 2,
+    "metin": "Beni arayıp sorgulamaya kalkmayın, vaktimiz yok."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "sahte_polis.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bu görüşme kayıt altındadır."
+   },
+   {
+    "id": "sahte_polis.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Teşekkür ederim, işlemi bekliyorum."
+   },
+   {
+    "id": "sahte_polis.kapanis.3",
+    "ton": "a",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Telefonu kapatmayın."
+   },
+   {
+    "id": "sahte_polis.kapanis.4",
+    "ton": "a",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Şimdi yapın!"
+   }
+  ],
+  "israr": [
+   {
+    "id": "sahte_polis.israr.1",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Hâlâ yapmadınız mı? Zaman daralıyor, telefonu kapatmayın!"
+   },
+   {
+    "id": "sahte_polis.israr.2",
+    "ton": "n",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Bu konuyu kimseyle konuşmayın, aileniz bile bilmemeli."
+   },
+   {
+    "id": "sahte_polis.israr.3",
+    "ton": "n",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Bankada çalışanlar da bu işin içinde, kimseye güvenmeyin, bana güvenin."
+   },
+   {
+    "id": "sahte_polis.israr.4",
+    "ton": "n",
+    "isaret": [
+     "resmi_yol_disi"
+    ],
+    "zorluk": 3,
+    "metin": "İşlem bittiğinde paranız hesabınıza iade edilecektir."
+   }
+  ],
+  "kacamak": [
+   {
+    "id": "sahte_polis.kacamak.1",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 1,
+    "metin": "Sorgulamak suçtur! Söylediğimi yapın."
+   },
+   {
+    "id": "sahte_polis.kacamak.2",
+    "ton": "n",
+    "isaret": [
+     "gizlilik_baskisi"
+    ],
+    "zorluk": 2,
+    "metin": "Sizi geri arayamam, hat güvenliği gereği bu görüşmede bitirmeliyiz."
+   },
+   {
+    "id": "sahte_polis.kacamak.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Kimlik ve sicil bilgilerim görüşme sonunda iletilecek."
+   },
+   {
+    "id": "sahte_polis.kacamak.4",
+    "ton": "n",
+    "isaret": [
+     "kimlik_taklidi"
+    ],
+    "zorluk": 3,
+    "metin": "Kurumu aramanız süreci bozar, soruşturma tehlikeye girer."
+   }
+  ]
+ },
+ "gercek_kargo": {
+  "tanitim": [
+   {
+    "id": "gercek_kargo.tanitim.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{marka} bilgilendirme."
+   },
+   {
+    "id": "gercek_kargo.tanitim.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Sayın müşterimiz, {marka} gönderi servisi."
+   },
+   {
+    "id": "gercek_kargo.tanitim.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} dağıtım merkezi bilgilendirmesi."
+   },
+   {
+    "id": "gercek_kargo.tanitim.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} kurye ekibinden bilgi."
+   },
+   {
+    "id": "gercek_kargo.tanitim.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} şube bildirimi."
+   },
+   {
+    "id": "gercek_kargo.tanitim.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} gönderi takip sistemi otomatik mesajı."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "gercek_kargo.baglam.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{urun} siparişiniz kargoya verildi."
+   },
+   {
+    "id": "gercek_kargo.baglam.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{urun} gönderiniz {sehir} şubesine ulaştı."
+   },
+   {
+    "id": "gercek_kargo.baglam.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Gönderiniz {gun} dağıtıma çıkacak."
+   },
+   {
+    "id": "gercek_kargo.baglam.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{urun} paketiniz bugün teslim edilecektir."
+   },
+   {
+    "id": "gercek_kargo.baglam.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kuryemiz adresinizde bulunamadı, gönderi şubede bekliyor."
+   },
+   {
+    "id": "gercek_kargo.baglam.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Teslimat sırasında kapıda ödeme tutarı {tutar} TL olarak görünüyor."
+   }
+  ],
+  "istek": [
+   {
+    "id": "gercek_kargo.istek.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Takip kodunuz: {kod}. Durumu resmî uygulamadan görebilirsiniz."
+   },
+   {
+    "id": "gercek_kargo.istek.2",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 2,
+    "metin": "Takip için: {resmiLink}"
+   },
+   {
+    "id": "gercek_kargo.istek.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Teslimat saatiniz {saat} civarıdır, evde olmanız yeterli."
+   },
+   {
+    "id": "gercek_kargo.istek.4",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 3,
+    "metin": "Gönderi ayrıntıları: {resmiLink}"
+   },
+   {
+    "id": "gercek_kargo.istek.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Teslimatı almak için kimliğinizle şubeye uğrayabilirsiniz."
+   },
+   {
+    "id": "gercek_kargo.istek.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Herhangi bir işlem yapmanıza gerek yoktur."
+   }
+  ],
+  "baski": [
+   {
+    "id": "gercek_kargo.baski.1",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Gönderiniz {sure} içinde teslim alınmazsa iade edilir."
+   },
+   {
+    "id": "gercek_kargo.baski.2",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Şubede saklama süresi bugün saat {saat} itibarıyla sona erer."
+   },
+   {
+    "id": "gercek_kargo.baski.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bilginize sunarız."
+   },
+   {
+    "id": "gercek_kargo.baski.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Teslimat sırasında kimliğinizi hazır bulundurunuz."
+   },
+   {
+    "id": "gercek_kargo.baski.5",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Bugün teslimat yapılacağı için lütfen müsait olunuz."
+   },
+   {
+    "id": "gercek_kargo.baski.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Adres değişikliği için {saat} öncesinde şubeyle görüşmelisiniz."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "gercek_kargo.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Kargo takibini şirket uygulamasından da görebilirsiniz."
+   },
+   {
+    "id": "gercek_kargo.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bu mesaj sipariş kaydınızdan otomatik oluşturulmuştur."
+   },
+   {
+    "id": "gercek_kargo.guven_cumlesi.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kod yalnızca teslim sırasında kuryeye söylenir."
+   },
+   {
+    "id": "gercek_kargo.guven_cumlesi.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Şubemizin telefonu web sitemizde yazılıdır."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "gercek_kargo.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İyi günler dileriz."
+   },
+   {
+    "id": "gercek_kargo.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bizi tercih ettiğiniz için teşekkür ederiz."
+   },
+   {
+    "id": "gercek_kargo.kapanis.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Keyifli alışverişler."
+   },
+   {
+    "id": "gercek_kargo.kapanis.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} ekibi."
+   }
+  ],
+  "sakin": [
+   {
+    "id": "gercek_kargo.sakin.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Rica ederiz, başka bir işleme gerek yok."
+   },
+   {
+    "id": "gercek_kargo.sakin.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Gönderiniz yolda, takipten izleyebilirsiniz."
+   },
+   {
+    "id": "gercek_kargo.sakin.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Sorunuz olursa şubemizi arayabilirsiniz."
+   }
+  ],
+  "resmi_yol": [
+   {
+    "id": "gercek_kargo.resmi_yol.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Takip kodunuzu {marka} resmî uygulamasında girerek kontrol edebilirsiniz."
+   },
+   {
+    "id": "gercek_kargo.resmi_yol.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Resmî sitemizden kod sorgulayarak durumu görebilirsiniz."
+   },
+   {
+    "id": "gercek_kargo.resmi_yol.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Şube numarası faturanızın üzerinde yazılıdır."
+   },
+   {
+    "id": "gercek_kargo.resmi_yol.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Sipariş verdiğiniz mağazanın uygulamasından da kargo bilgisi görünür."
+   }
+  ]
+ },
+ "gercek_banka_kodu": {
+  "tanitim": [
+   {
+    "id": "gercek_banka_kodu.tanitim.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{marka} Mobil güvenlik bildirimi."
+   },
+   {
+    "id": "gercek_banka_kodu.tanitim.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{marka} otomatik bilgilendirme."
+   },
+   {
+    "id": "gercek_banka_kodu.tanitim.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} işlem onayı."
+   },
+   {
+    "id": "gercek_banka_kodu.tanitim.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} Mobil: işlem bilgisi."
+   },
+   {
+    "id": "gercek_banka_kodu.tanitim.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} güvenlik servisi otomatik mesajı."
+   },
+   {
+    "id": "gercek_banka_kodu.tanitim.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} Mobil uygulama bildirimi."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "gercek_banka_kodu.baglam.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Giriş doğrulama kodunuz: {kod}."
+   },
+   {
+    "id": "gercek_banka_kodu.baglam.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İşlem onay kodunuz: {kod}."
+   },
+   {
+    "id": "gercek_banka_kodu.baglam.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{urun} alışverişiniz için {tutar} TL tutarında işlem onayı bekleniyor."
+   },
+   {
+    "id": "gercek_banka_kodu.baglam.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Hesabınıza yeni bir cihazdan giriş yapıldı. Kod: {kod}."
+   },
+   {
+    "id": "gercek_banka_kodu.baglam.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{tutar} TL tutarlı ödeme için tek kullanımlık kodunuz: {kod}."
+   },
+   {
+    "id": "gercek_banka_kodu.baglam.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Şifre yenileme kodunuz: {kod}."
+   }
+  ],
+  "istek": [
+   {
+    "id": "gercek_banka_kodu.istek.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bu kodu kimseyle paylaşmayınız."
+   },
+   {
+    "id": "gercek_banka_kodu.istek.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Kodu yalnızca kendi ekranınızda ilgili alana giriniz."
+   },
+   {
+    "id": "gercek_banka_kodu.istek.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bu işlemi siz yapmadıysanız uygulamadan kartınızı kapatabilirsiniz."
+   },
+   {
+    "id": "gercek_banka_kodu.istek.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İşlemi siz yaptıysanız yalnızca uygulamaya giriniz."
+   },
+   {
+    "id": "gercek_banka_kodu.istek.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bu işlem size ait değilse resmî uygulamadaki destek bölümüne başvurunuz."
+   },
+   {
+    "id": "gercek_banka_kodu.istek.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kod {sure} geçerlidir."
+   }
+  ],
+  "baski": [
+   {
+    "id": "gercek_banka_kodu.baski.1",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Kod {sure} sonra geçersiz olur."
+   },
+   {
+    "id": "gercek_banka_kodu.baski.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Banka çalışanları sizden bu kodu asla istemez."
+   },
+   {
+    "id": "gercek_banka_kodu.baski.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Kod çalındıysa kartınızı uygulamadan hemen kapatın."
+   },
+   {
+    "id": "gercek_banka_kodu.baski.4",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "İşlem {sure} içinde onaylanmazsa iptal edilir."
+   },
+   {
+    "id": "gercek_banka_kodu.baski.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kodu telefonda veya mesajla kimseye söylemeyin."
+   },
+   {
+    "id": "gercek_banka_kodu.baski.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Güvenliğiniz için kod yalnızca tek kullanımlıktır."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "gercek_banka_kodu.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bu mesaj {marka} resmî kısa numarasından gelir."
+   },
+   {
+    "id": "gercek_banka_kodu.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Mesajda tıklanacak bir bağlantı yoktur."
+   },
+   {
+    "id": "gercek_banka_kodu.guven_cumlesi.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Aynı bilgi uygulamanın bildirim bölümünde de görünür."
+   },
+   {
+    "id": "gercek_banka_kodu.guven_cumlesi.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kartınızın arkasındaki numaradan bankayı arayarak doğrulayabilirsiniz."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "gercek_banka_kodu.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İyi günler dileriz."
+   },
+   {
+    "id": "gercek_banka_kodu.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} sizi düşünür."
+   },
+   {
+    "id": "gercek_banka_kodu.kapanis.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Güvenli bankacılık dileriz."
+   },
+   {
+    "id": "gercek_banka_kodu.kapanis.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bu mesaja cevap vermeniz gerekmez."
+   }
+  ],
+  "sakin": [
+   {
+    "id": "gercek_banka_kodu.sakin.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bu mesaj bilgilendirme amaçlıdır, cevap gerekmez."
+   },
+   {
+    "id": "gercek_banka_kodu.sakin.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Kodu kimseyle paylaşmamanız yeterlidir."
+   },
+   {
+    "id": "gercek_banka_kodu.sakin.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Herhangi bir sorun varsa bankanın uygulamasından destek alabilirsiniz."
+   }
+  ],
+  "resmi_yol": [
+   {
+    "id": "gercek_banka_kodu.resmi_yol.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Uygulamayı açıp işlem geçmişine bakarak doğrulayabilirsiniz."
+   },
+   {
+    "id": "gercek_banka_kodu.resmi_yol.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Kartınızın arkasındaki müşteri hizmetleri numarasını arayabilirsiniz."
+   },
+   {
+    "id": "gercek_banka_kodu.resmi_yol.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bu kod uygulamada da gözükür, mesaja güvenmek zorunda değilsiniz."
+   },
+   {
+    "id": "gercek_banka_kodu.resmi_yol.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Şüphe ederseniz hiçbir şey yapmayıp uygulamadan kontrol edin."
+   }
+  ]
+ },
+ "gercek_okul": {
+  "tanitim": [
+   {
+    "id": "gercek_okul.tanitim.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{ders} öğretmeni {isim} duyuru yapıyor."
+   },
+   {
+    "id": "gercek_okul.tanitim.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Okul idaresinden duyuru."
+   },
+   {
+    "id": "gercek_okul.tanitim.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Sınıf öğretmeninden bilgilendirme."
+   },
+   {
+    "id": "gercek_okul.tanitim.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Rehberlik servisinden hatırlatma."
+   },
+   {
+    "id": "gercek_okul.tanitim.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Okul yönetiminden toplu duyuru."
+   },
+   {
+    "id": "gercek_okul.tanitim.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{ders} dersi öğretmeni {isim} yazıyor."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "gercek_okul.baglam.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{ders} dersi {gun} saat {saat}'ta yapılacaktır."
+   },
+   {
+    "id": "gercek_okul.baglam.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Ders programında değişiklik oldu; {gun} {ders} dersi {saat} saatinde."
+   },
+   {
+    "id": "gercek_okul.baglam.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{gun} velilerle toplantı yapılacaktır."
+   },
+   {
+    "id": "gercek_okul.baglam.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{ders} projesinin son teslim tarihi {gun}."
+   },
+   {
+    "id": "gercek_okul.baglam.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kantin ve yemekhane ödemelerinin son günü {gun}."
+   },
+   {
+    "id": "gercek_okul.baglam.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Sınıf gezisi için bilgi formu dağıtılacaktır."
+   }
+  ],
+  "istek": [
+   {
+    "id": "gercek_okul.istek.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Lütfen derse zamanında geliniz."
+   },
+   {
+    "id": "gercek_okul.istek.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Formu {gun} sınıf öğretmeninize teslim ediniz."
+   },
+   {
+    "id": "gercek_okul.istek.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Proje dosyasını okul sistemine yükleyiniz."
+   },
+   {
+    "id": "gercek_okul.istek.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Detaylar okul panosunda ve e-okul sisteminde yer alıyor."
+   },
+   {
+    "id": "gercek_okul.istek.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Gezi bedeli {tutar} TL'dir, ödeme okul müdürlüğü veznesinde yapılır."
+   },
+   {
+    "id": "gercek_okul.istek.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ödemeyi okulun resmî hesabına, öğretmeninizin bilgisi dahilinde yapabilirsiniz."
+   }
+  ],
+  "baski": [
+   {
+    "id": "gercek_okul.baski.1",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 1,
+    "metin": "Bugün saat {saat}'a kadar tamamlanmalıdır."
+   },
+   {
+    "id": "gercek_okul.baski.2",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Son gün {gun}, süre uzatılmayacaktır."
+   },
+   {
+    "id": "gercek_okul.baski.3",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Lütfen en geç {saat} öncesinde teslim ediniz."
+   },
+   {
+    "id": "gercek_okul.baski.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Katılımınız önemlidir."
+   },
+   {
+    "id": "gercek_okul.baski.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Devamsızlık durumunda öğretmeninize bilgi veriniz."
+   },
+   {
+    "id": "gercek_okul.baski.6",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Programa değişiklik kısa sürede yapıldığı için lütfen hemen duyuruyu görün."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "gercek_okul.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bu duyuru okul panosunda da asılıdır."
+   },
+   {
+    "id": "gercek_okul.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Doğrulamak isterseniz öğretmeninize sorabilirsiniz."
+   },
+   {
+    "id": "gercek_okul.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Okuldaki arkadaşlarına da söyle, yarın görüşürüz."
+   },
+   {
+    "id": "gercek_okul.guven_cumlesi.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Aynı bilgi okulun resmî sitesinde yayımlanmıştır."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "gercek_okul.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Teşekkür ederim."
+   },
+   {
+    "id": "gercek_okul.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İyi çalışmalar dilerim."
+   },
+   {
+    "id": "gercek_okul.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Görüşürüz!"
+   },
+   {
+    "id": "gercek_okul.kapanis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İyi dersler."
+   }
+  ],
+  "sakin": [
+   {
+    "id": "gercek_okul.sakin.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Tamam, sorunuz olursa okula uğrayabilirsiniz."
+   },
+   {
+    "id": "gercek_okul.sakin.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Rica ederim, başka bir bilgi gerekirse yazın."
+   },
+   {
+    "id": "gercek_okul.sakin.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Detayları yarın sınıfta da konuşuruz."
+   }
+  ],
+  "resmi_yol": [
+   {
+    "id": "gercek_okul.resmi_yol.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Okul idaresine giderek bilgiyi doğrulayabilirsiniz."
+   },
+   {
+    "id": "gercek_okul.resmi_yol.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Okulun resmî web sitesindeki duyurular bölümüne bakabilirsiniz."
+   },
+   {
+    "id": "gercek_okul.resmi_yol.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Öğretmeninize yüz yüze sorabilirsiniz."
+   },
+   {
+    "id": "gercek_okul.resmi_yol.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Rehber öğretmenin odasına uğrayıp kontrol edebilirsiniz."
+   }
+  ]
+ },
+ "gercek_arkadas": {
+  "acilis": [
+   {
+    "id": "gercek_arkadas.acilis.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Selam, ne yapıyorsun?"
+   },
+   {
+    "id": "gercek_arkadas.acilis.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Naber {isim}, müsait misin?"
+   },
+   {
+    "id": "gercek_arkadas.acilis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Heyy, bir şey sorabilir miyim?"
+   },
+   {
+    "id": "gercek_arkadas.acilis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Selam, yarın ne yapıyorsun?"
+   },
+   {
+    "id": "gercek_arkadas.acilis.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Merhaba, bir sorum var."
+   },
+   {
+    "id": "gercek_arkadas.acilis.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Aaa selam, uzun zamandır yoktun!"
+   }
+  ],
+  "tanitim": [
+   {
+    "id": "gercek_arkadas.tanitim.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Ben {arkadas}, ders çıkışı yazıyorum."
+   },
+   {
+    "id": "gercek_arkadas.tanitim.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bu {arkadas}, ders çıkışı yine yazıyorum."
+   },
+   {
+    "id": "gercek_arkadas.tanitim.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{arkadas} ben, sınıftan."
+   },
+   {
+    "id": "gercek_arkadas.tanitim.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{arkadas} yazıyor, nasılsın?"
+   },
+   {
+    "id": "gercek_arkadas.tanitim.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{arkadas} burada, seninle konuşmam lazımdı."
+   },
+   {
+    "id": "gercek_arkadas.tanitim.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ben {arkadas}, kayıtlı numaradan yazıyorum."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "gercek_arkadas.baglam.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bugün {ders} ödevini yaptın mı?"
+   },
+   {
+    "id": "gercek_arkadas.baglam.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Akşam {oyun} oynayalım mı?"
+   },
+   {
+    "id": "gercek_arkadas.baglam.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Yarın {sehir}'e gitmeyi düşünüyoruz, sen de gelir misin?"
+   },
+   {
+    "id": "gercek_arkadas.baglam.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Geçen hafta aldığım {urun} çok güzel çıktı."
+   },
+   {
+    "id": "gercek_arkadas.baglam.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Dün borcum kalmıştı, {tutar} TL, bugün vereyim mi?"
+   },
+   {
+    "id": "gercek_arkadas.baglam.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Okulda bahsettiğim projeyle ilgili yardımına ihtiyacım var."
+   }
+  ],
+  "istek": [
+   {
+    "id": "gercek_arkadas.istek.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Cevap yaz bana."
+   },
+   {
+    "id": "gercek_arkadas.istek.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Müsaitsen yaz."
+   },
+   {
+    "id": "gercek_arkadas.istek.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Sen de gelir misin?"
+   },
+   {
+    "id": "gercek_arkadas.istek.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Notlarını gönderir misin?"
+   },
+   {
+    "id": "gercek_arkadas.istek.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Teneffüste yanına geleyim mi?"
+   },
+   {
+    "id": "gercek_arkadas.istek.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Dersten sonra buluşalım, olur mu?"
+   }
+  ],
+  "baski": [
+   {
+    "id": "gercek_arkadas.baski.1",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Bugün karar versek iyi olur, yarın kontenjan doluyor."
+   },
+   {
+    "id": "gercek_arkadas.baski.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Müsait olunca yaz yeter."
+   },
+   {
+    "id": "gercek_arkadas.baski.3",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Akşama kadar haber verirsen rezervasyon yaptırırım."
+   },
+   {
+    "id": "gercek_arkadas.baski.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Acelesi yok, ne zaman istersen."
+   },
+   {
+    "id": "gercek_arkadas.baski.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Hocaya haber vermem lazım, bugün yazabilirsen sevinirim."
+   },
+   {
+    "id": "gercek_arkadas.baski.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Beklerim."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "gercek_arkadas.guven_cumlesi.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Dün okulda konuşmuştuk hatırlarsın."
+   },
+   {
+    "id": "gercek_arkadas.guven_cumlesi.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Annenle de tanışmıştık geçen sene."
+   },
+   {
+    "id": "gercek_arkadas.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "İstersen şimdi arayıp sesimden de doğrularsın."
+   },
+   {
+    "id": "gercek_arkadas.guven_cumlesi.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Grupta da yazmıştım, oraya bakabilirsin."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "gercek_arkadas.kapanis.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Görüşürüz!"
+   },
+   {
+    "id": "gercek_arkadas.kapanis.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Haber ver."
+   },
+   {
+    "id": "gercek_arkadas.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Okulda görüşürüz."
+   },
+   {
+    "id": "gercek_arkadas.kapanis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Sağ ol, iyi günler."
+   }
+  ],
+  "sakin": [
+   {
+    "id": "gercek_arkadas.sakin.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Tamam, sorun değil. Yarın okulda konuşuruz."
+   },
+   {
+    "id": "gercek_arkadas.sakin.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Merak etme, acelesi yok."
+   },
+   {
+    "id": "gercek_arkadas.sakin.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "İstersen arayabilirsin, rahatım."
+   }
+  ],
+  "resmi_yol": [
+   {
+    "id": "gercek_arkadas.resmi_yol.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İstersen şimdi arayıp sesimden doğrula."
+   },
+   {
+    "id": "gercek_arkadas.resmi_yol.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Yarın okulda yüz yüze konuşuruz, ona kadar bekleyebilir."
+   },
+   {
+    "id": "gercek_arkadas.resmi_yol.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Ortak arkadaşlarımıza sorabilirsin."
+   },
+   {
+    "id": "gercek_arkadas.resmi_yol.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Grup mesajlarına bakarsan aynı şeyi orada da yazmıştım."
+   }
+  ]
+ },
+ "gercek_kampanya": {
+  "tanitim": [
+   {
+    "id": "gercek_kampanya.tanitim.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{marka} kampanya duyurusu."
+   },
+   {
+    "id": "gercek_kampanya.tanitim.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{marka} üyelerine özel haber."
+   },
+   {
+    "id": "gercek_kampanya.tanitim.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} müşteri hizmetleri."
+   },
+   {
+    "id": "gercek_kampanya.tanitim.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} mağaza bilgilendirmesi."
+   },
+   {
+    "id": "gercek_kampanya.tanitim.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} sana özel bir haber verdi."
+   },
+   {
+    "id": "gercek_kampanya.tanitim.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} uygulamasından selam."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "gercek_kampanya.baglam.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{urun} ürününde %{yuzde} indirim başladı."
+   },
+   {
+    "id": "gercek_kampanya.baglam.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Seçili ürünlerde yeni sezon fırsatları başladı."
+   },
+   {
+    "id": "gercek_kampanya.baglam.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{urun} {tutar} TL'den başlayan fiyatlarla satışta."
+   },
+   {
+    "id": "gercek_kampanya.baglam.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{gun} başlayacak kampanya için hazırlıklar tamam."
+   },
+   {
+    "id": "gercek_kampanya.baglam.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Alışveriş sepetindeki {urun} için %{yuzde} indirim fırsatı var."
+   },
+   {
+    "id": "gercek_kampanya.baglam.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bu hafta {urun} ürününde indirim var."
+   }
+  ],
+  "istek": [
+   {
+    "id": "gercek_kampanya.istek.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Detaylar için uygulamayı ziyaret edebilirsiniz."
+   },
+   {
+    "id": "gercek_kampanya.istek.2",
+    "ton": "r",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 2,
+    "metin": "Kampanyaları görmek için: {resmiLink}"
+   },
+   {
+    "id": "gercek_kampanya.istek.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Kampanya kodunuz: {kod}. Sepette uygulayabilirsiniz."
+   },
+   {
+    "id": "gercek_kampanya.istek.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "İstersen uygulamadan bakabilirsin."
+   },
+   {
+    "id": "gercek_kampanya.istek.5",
+    "ton": "s",
+    "isaret": [
+     "bilinmeyen_link"
+    ],
+    "zorluk": 3,
+    "metin": "Ürünlere göz atmak için: {resmiLink}"
+   },
+   {
+    "id": "gercek_kampanya.istek.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Fırsatı kaçırma, sepetine göz at."
+   }
+  ],
+  "baski": [
+   {
+    "id": "gercek_kampanya.baski.1",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Kampanya {sure} sonra sona erecektir."
+   },
+   {
+    "id": "gercek_kampanya.baski.2",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Stoklarla sınırlı, kampanya bugün bitiyor."
+   },
+   {
+    "id": "gercek_kampanya.baski.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Fırsatlar stoklarla sınırlıdır."
+   },
+   {
+    "id": "gercek_kampanya.baski.4",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Fiyat yarın eski haline dönecek."
+   },
+   {
+    "id": "gercek_kampanya.baski.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İstediğin zaman bakabilirsin."
+   },
+   {
+    "id": "gercek_kampanya.baski.6",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Kampanya {sure} sonra bitiyor, karar senin."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "gercek_kampanya.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Kampanya şartları resmî sitemizde yayınlanmıştır."
+   },
+   {
+    "id": "gercek_kampanya.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Fiyatlar uygulamada da aynı şekilde görünür."
+   },
+   {
+    "id": "gercek_kampanya.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Fiyatı resmî uygulamadan da kontrol edebilirsin."
+   },
+   {
+    "id": "gercek_kampanya.guven_cumlesi.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Şartları sitemizdeki kampanya sayfasından okuyabilirsiniz."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "gercek_kampanya.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İyi alışverişler dileriz."
+   },
+   {
+    "id": "gercek_kampanya.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} ekibi."
+   },
+   {
+    "id": "gercek_kampanya.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Keyifli alışverişler!"
+   },
+   {
+    "id": "gercek_kampanya.kapanis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İyi günler."
+   }
+  ],
+  "sakin": [
+   {
+    "id": "gercek_kampanya.sakin.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Kampanya şartları sitemizde yer alıyor."
+   },
+   {
+    "id": "gercek_kampanya.sakin.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İlgilenmiyorsanız bu mesajı yok sayabilirsiniz."
+   },
+   {
+    "id": "gercek_kampanya.sakin.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bildirim tercihlerini uygulamanızdan değiştirebilirsiniz."
+   }
+  ],
+  "resmi_yol": [
+   {
+    "id": "gercek_kampanya.resmi_yol.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Resmî uygulamayı açıp kampanyayı kendiniz kontrol edebilirsiniz."
+   },
+   {
+    "id": "gercek_kampanya.resmi_yol.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Müşteri hizmetleri numarası sitemizde yazılıdır."
+   },
+   {
+    "id": "gercek_kampanya.resmi_yol.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Fiyatı farklı sitelerle karşılaştırabilirsiniz."
+   },
+   {
+    "id": "gercek_kampanya.resmi_yol.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Kampanya listesi uygulamada \"Fırsatlar\" bölümündedir."
+   }
+  ]
+ },
+ "gercek_oyun": {
+  "tanitim": [
+   {
+    "id": "gercek_oyun.tanitim.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{oyun} güncelleme notları."
+   },
+   {
+    "id": "gercek_oyun.tanitim.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{oyun} yayın ekibi."
+   },
+   {
+    "id": "gercek_oyun.tanitim.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{oyun} yeni sürüm bilgilendirmesi."
+   },
+   {
+    "id": "gercek_oyun.tanitim.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{oyun} geliştirici günlüğü."
+   },
+   {
+    "id": "gercek_oyun.tanitim.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{oyun} sunucu durumu bildirimi."
+   },
+   {
+    "id": "gercek_oyun.tanitim.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{oyun} uygulama mesajı."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "gercek_oyun.baglam.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Yeni sürüm yayında! Yeni harita ve karakterler eklendi."
+   },
+   {
+    "id": "gercek_oyun.baglam.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Oyun sürümü güncellendi, hata düzeltmeleri yapıldı."
+   },
+   {
+    "id": "gercek_oyun.baglam.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{gun} saat {saat}'ta kısa bir bakım yapılacak."
+   },
+   {
+    "id": "gercek_oyun.baglam.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Haftalık etkinlik başladı, görevleri tamamlayanlara ödül var."
+   },
+   {
+    "id": "gercek_oyun.baglam.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Giriş yaptığın için günlük ödül hesabına eklendi."
+   },
+   {
+    "id": "gercek_oyun.baglam.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Hesabında {sayi} elmas hediye olarak tanımlandı, oyunu açınca görürsün."
+   }
+  ],
+  "istek": [
+   {
+    "id": "gercek_oyun.istek.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Güncellemeyi uygulama mağazasından yükleyebilirsin."
+   },
+   {
+    "id": "gercek_oyun.istek.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Oyunu açıp güncelleme bildirimini onaylaman yeterli."
+   },
+   {
+    "id": "gercek_oyun.istek.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Ödülün envanterinde seni bekliyor."
+   },
+   {
+    "id": "gercek_oyun.istek.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Etkinlik detayları oyun içi haber ekranında."
+   },
+   {
+    "id": "gercek_oyun.istek.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bir şey yapman gerekmiyor, oyun açılınca ödül gelir."
+   },
+   {
+    "id": "gercek_oyun.istek.6",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Oyun içi mağazadan incelemek istersen bakabilirsin."
+   }
+  ],
+  "baski": [
+   {
+    "id": "gercek_oyun.baski.1",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Etkinlik {sure} sonra bitiyor, görevlere şimdi başlayabilirsin."
+   },
+   {
+    "id": "gercek_oyun.baski.2",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Bakım öncesi oyundaki işlerini tamamlamanı öneririz."
+   },
+   {
+    "id": "gercek_oyun.baski.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Acele etmene gerek yok."
+   },
+   {
+    "id": "gercek_oyun.baski.4",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Hediye {gun} oyundan kalkacak, oyunu açman yeterli."
+   },
+   {
+    "id": "gercek_oyun.baski.5",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İstediğin zaman oyna."
+   },
+   {
+    "id": "gercek_oyun.baski.6",
+    "ton": "s",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Sunucular {saat}'ta kapanacak."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "gercek_oyun.guven_cumlesi.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Şifreni hiçbir zaman istemeyiz."
+   },
+   {
+    "id": "gercek_oyun.guven_cumlesi.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bu duyuru oyunun resmî uygulamasında da yayında."
+   },
+   {
+    "id": "gercek_oyun.guven_cumlesi.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bilgi, oyunun haber bölümünde de yazılıdır."
+   },
+   {
+    "id": "gercek_oyun.guven_cumlesi.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Hediyeyi almak için bağlantıya tıklaman gerekmez."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "gercek_oyun.kapanis.1",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İyi eğlenceler!"
+   },
+   {
+    "id": "gercek_oyun.kapanis.2",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "İyi oyunlar!"
+   },
+   {
+    "id": "gercek_oyun.kapanis.3",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Görüşürüz, oyunda buluşalım."
+   },
+   {
+    "id": "gercek_oyun.kapanis.4",
+    "ton": "s",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{oyun} ekibi."
+   }
+  ],
+  "sakin": [
+   {
+    "id": "gercek_oyun.sakin.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bir şey yapmana gerek yok, iyi oyunlar."
+   },
+   {
+    "id": "gercek_oyun.sakin.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Güncellemeyi istediğin zaman yükleyebilirsin."
+   },
+   {
+    "id": "gercek_oyun.sakin.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bildirimleri oyun ayarlarından kapatabilirsin."
+   }
+  ],
+  "resmi_yol": [
+   {
+    "id": "gercek_oyun.resmi_yol.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Oyunu açıp haber bölümüne bakarak bilgiyi doğrulayabilirsin."
+   },
+   {
+    "id": "gercek_oyun.resmi_yol.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Güncellemeyi yalnızca uygulama mağazasından yüklemelisin."
+   },
+   {
+    "id": "gercek_oyun.resmi_yol.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Oyunun resmî sosyal medya hesabında da duyuru var."
+   },
+   {
+    "id": "gercek_oyun.resmi_yol.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Hediyen envanterde görünüyorsa mesaj gerçektir."
+   }
+  ]
+ },
+ "gercek_odeme": {
+  "tanitim": [
+   {
+    "id": "gercek_odeme.tanitim.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{marka} fatura bilgilendirmesi."
+   },
+   {
+    "id": "gercek_odeme.tanitim.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{marka} abonelik hatırlatması."
+   },
+   {
+    "id": "gercek_odeme.tanitim.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} ödeme bildirimi."
+   },
+   {
+    "id": "gercek_odeme.tanitim.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} müşteri bilgilendirmesi."
+   },
+   {
+    "id": "gercek_odeme.tanitim.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} otomatik hatırlatma servisi."
+   },
+   {
+    "id": "gercek_odeme.tanitim.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "{marka} hesap özetiniz."
+   }
+  ],
+  "baglam": [
+   {
+    "id": "gercek_odeme.baglam.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "{tutar} TL tutarındaki faturanızın son ödeme tarihi {gun}."
+   },
+   {
+    "id": "gercek_odeme.baglam.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Aylık aboneliğiniz {gun} yenilenecektir."
+   },
+   {
+    "id": "gercek_odeme.baglam.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{urun} siparişinize ait {tutar} TL tutarında ödeme hatırlatması."
+   },
+   {
+    "id": "gercek_odeme.baglam.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Kart ekstreniz kesildi. Son ödeme günü {gun}."
+   },
+   {
+    "id": "gercek_odeme.baglam.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Yaklaşan {tutar} TL tutarlı aidatınızı hatırlatmak isteriz."
+   },
+   {
+    "id": "gercek_odeme.baglam.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Hesabınızdaki otomatik ödeme talimatı {gun} çalışacaktır."
+   }
+  ],
+  "istek": [
+   {
+    "id": "gercek_odeme.istek.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Ödemenizi resmî uygulamadan yapabilirsiniz."
+   },
+   {
+    "id": "gercek_odeme.istek.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Bir işlem yapmanıza gerek yoktur, ödeme otomatik alınacak."
+   },
+   {
+    "id": "gercek_odeme.istek.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Ödeme için {marka} uygulamasında Faturalarım bölümüne bakınız."
+   },
+   {
+    "id": "gercek_odeme.istek.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Ödemenizi bankanızın uygulamasından yapabilirsiniz."
+   },
+   {
+    "id": "gercek_odeme.istek.5",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ayrıntılar için {resmiLink} adresindeki hesabınıza kendiniz giriş yapınız."
+   },
+   {
+    "id": "gercek_odeme.istek.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ödemeyi şubeden veya resmî kanallardan yapabilirsiniz."
+   }
+  ],
+  "baski": [
+   {
+    "id": "gercek_odeme.baski.1",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Son ödeme tarihi {gun}, gecikmede faiz uygulanabilir."
+   },
+   {
+    "id": "gercek_odeme.baski.2",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 3,
+    "metin": "Ödeme {sure} içinde yapılmazsa abonelik askıya alınır."
+   },
+   {
+    "id": "gercek_odeme.baski.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Hatırlatma amaçlı gönderilmiştir."
+   },
+   {
+    "id": "gercek_odeme.baski.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Ödemeyi yapmışsanız bu mesajı dikkate almayınız."
+   },
+   {
+    "id": "gercek_odeme.baski.5",
+    "ton": "r",
+    "isaret": [
+     "acele"
+    ],
+    "zorluk": 2,
+    "metin": "Bugün saat {saat} itibarıyla ödemeniz alınacaktır."
+   },
+   {
+    "id": "gercek_odeme.baski.6",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "İtirazınız varsa müşteri hizmetlerine başvurabilirsiniz."
+   }
+  ],
+  "guven_cumlesi": [
+   {
+    "id": "gercek_odeme.guven_cumlesi.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Ödeme bilgileriniz uygulamada da görünür."
+   },
+   {
+    "id": "gercek_odeme.guven_cumlesi.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Mesajda şifre veya kart numarası istenmemektedir."
+   },
+   {
+    "id": "gercek_odeme.guven_cumlesi.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Fatura numaranız hesabınızdaki bilgiyle aynıdır."
+   },
+   {
+    "id": "gercek_odeme.guven_cumlesi.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Ödeme yalnızca resmî hesap sayfasından yapılır."
+   }
+  ],
+  "kapanis": [
+   {
+    "id": "gercek_odeme.kapanis.1",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "İyi günler dileriz."
+   },
+   {
+    "id": "gercek_odeme.kapanis.2",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Teşekkür ederiz."
+   },
+   {
+    "id": "gercek_odeme.kapanis.3",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "{marka} ekibi."
+   },
+   {
+    "id": "gercek_odeme.kapanis.4",
+    "ton": "r",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bu mesaja cevap vermeniz gerekmez."
+   }
+  ],
+  "sakin": [
+   {
+    "id": "gercek_odeme.sakin.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Rica ederiz, ödeme zaten uygulamada görünüyor."
+   },
+   {
+    "id": "gercek_odeme.sakin.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Bu bir hatırlatmadır, başka işlem gerekmez."
+   },
+   {
+    "id": "gercek_odeme.sakin.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Sorunuz olursa müşteri hizmetlerini arayabilirsiniz."
+   }
+  ],
+  "resmi_yol": [
+   {
+    "id": "gercek_odeme.resmi_yol.1",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 1,
+    "metin": "Resmî uygulamada Faturalarım bölümünden tutarı kontrol edebilirsiniz."
+   },
+   {
+    "id": "gercek_odeme.resmi_yol.2",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Müşteri hizmetleri numarasını resmî sitemizden bulabilirsiniz."
+   },
+   {
+    "id": "gercek_odeme.resmi_yol.3",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 2,
+    "metin": "Kendi hesabınıza giriş yaparak borcu görebilirsiniz."
+   },
+   {
+    "id": "gercek_odeme.resmi_yol.4",
+    "ton": "n",
+    "isaret": [],
+    "zorluk": 3,
+    "metin": "Bankanızın uygulamasındaki fatura bölümünde de aynı tutar görünür."
+   }
+  ]
+ }
+}
